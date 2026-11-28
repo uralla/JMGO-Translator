@@ -84,8 +84,13 @@ def render(frame, items, all_rows):
         left=max(0,left); right=min(w,right)
         if right-left<tw: left=max(0,x-pad); right=min(w,r+pad)
         maxwidth=right-left-2*pad
-        if maxwidth<8: continue
-        ideal=max(12,min(round(h*.036),round(th*.94)))
+        if maxwidth<8:
+            hits.append((orig,source,text)); continue
+        # Similar-height OCR labels share a reference font size.
+        comparable=[ob[3]-ob[1] for _,ob in boxes
+                    if .8*th <= ob[3]-ob[1] <= 1.25*th]
+        common=median(comparable) if comparable else th
+        ideal=max(12,min(round(h*.036),round(common*.94)))
         minimum=min(ideal,max(12,round(h*.017)))
         def candidate(lines,f):
             lineh=max(1,round(f.size*1.14)); textw=max(f.getlength(s) for s in lines)
@@ -96,17 +101,12 @@ def render(frame, items, all_rows):
             if any(overlaps(area,ob) for ob in others+placed): return None
             return area,tx,ty,lineh
         choice=None
+        # Prefer full words at the common size over unnecessarily small type.
         for n in range(ideal,minimum-1,-1):
             f=font(n); lines=wrap(text,f,maxwidth)
-            if lines and len(lines)==1:
+            if lines and len(lines)<=2:
                 c=candidate(lines,f)
                 if c: choice=(lines,f,c); break
-        if not choice:
-            for n in range(ideal,minimum-1,-1):
-                f=font(n); lines=wrap(text,f,maxwidth)
-                if lines and len(lines)<=2:
-                    c=candidate(lines,f)
-                    if c: choice=(lines,f,c); break
         if not choice:
             f=font(minimum); short=shorten(text,f,maxwidth)
             if short:
