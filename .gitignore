@@ -19,3 +19,5 @@ ocr.tsv
 # Local user edits (review before sharing)
 dictionary.user.json
 dictionary.user.tmp
+
+translation-diagnostics.jsonl
