@@ -4,7 +4,8 @@ import tkinter as tk
 from tkinter import ttk
 from PIL import Image, ImageTk, ImageChops, ImageStat
 from dictionary import ui_translate
-from overlay import render
+from overlay import render, rect
+from hover_help import HoverHelp, EditTranslation
 
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / 'translation-cache.json'
@@ -44,7 +45,7 @@ def get_device(ip):
 
 class App:
     def __init__(self):
-        self.root=tk.Tk(); self.root.title('JMGO Translator — версия 0.2'); self.root.geometry('1250x800')
+        self.root=tk.Tk(); self.root.title('JMGO Translator — версия 0.3'); self.root.geometry('1250x800')
         self.root.minsize(650,420)
         self.ip=tk.StringVar(value=os.environ.get('JMGO_IP','')); self.lang=tk.StringVar(value='ru'); self.auto=tk.BooleanVar(value=True)
         self.state=tk.StringVar(value='Подключение…'); self.device=None; self.frame=None; self.items=[]; self.hits=[]; self.base_status=""; self.image_id=None; self.photo=None; self.scale=1; self.offset=(0,0)
@@ -56,7 +57,11 @@ class App:
         ttk.Button(top,text='Обновить / подключить',command=self.change).pack(side='left')
         self.canvas=tk.Canvas(self.root,bg='#181818',highlightthickness=0); self.canvas.pack(fill='both',expand=True)
         self.canvas.bind('<Configure>',lambda e:self.draw()); self.canvas.bind('<Button-1>',self.click)
-        self.canvas.bind('<Motion>',self.hover); self.canvas.bind('<Leave>',lambda e:self.state.set(self.base_status))
+        self.help=HoverHelp(self.canvas,self.hit_at,self.lang.get,self.state,lambda: self.base_status)
+        self.canvas.bind('<Motion>',self.help.move); self.canvas.bind('<Leave>',self.help.leave)
+        self.canvas.bind('<Button-3>',self.edit)
+        self.canvas.bind('<Button-2>',self.edit)
+        self.canvas.bind('<Control-Button-1>',self.edit)
         bottom=ttk.Frame(self.root); bottom.pack(fill='x',padx=8,pady=5)
         for label,key in [('Home','HOME'),('Назад','BACK'),('↑','DPAD_UP'),('↓','DPAD_DOWN'),('←','DPAD_LEFT'),('→','DPAD_RIGHT'),('OK','DPAD_CENTER'),('Меню','MENU')]: ttk.Button(bottom,text=label,width=7,command=lambda k=key:self.key(k)).pack(side='left')
         statusbar=ttk.Frame(self.root,height=46); statusbar.pack(fill='x',padx=8,pady=(0,5)); statusbar.pack_propagate(False)
@@ -68,6 +73,7 @@ class App:
         threading.Thread(target=self.command_worker,daemon=True).start()
         threading.Thread(target=self.worker,daemon=True).start(); self.root.after(75,self.poll)
     def change(self):
+        self.help.clear()
         with self.lock:
             ip=self.ip.get().strip()
             if ip != self.config[0]: self.device=None
@@ -93,9 +99,12 @@ class App:
                             rows=json.loads(run([str(ROOT/'vision'),str(path)],timeout=30))
                             for row in rows:
                                 t=row['text']; count=len(HAN.findall(t))
-                                if count<2: continue
                                 val,method=ui_translate(t,lang)
                                 if val and HAN.search(val): val=None
+                                # Short labels and Latin abbreviations require an exact dictionary match.
+                                if not val and count==0: continue
+                                if not val and count==1: continue
+                                if val and count==1 and row.get('confidence',1)<.45: continue
                                 if not val and auto and row.get('confidence',1)>=.38:
                                     val=cache.get(lang+'|'+t)
                                     if not val: pending.append(t)
@@ -111,6 +120,16 @@ class App:
                             if auto: items=[(r,v or cache.get(lang+'|'+t),t) for r,v,t in items]
                         items=[(r,v,t) for r,v,t in items if v and not HAN.search(v)]
                         composite,hits=render(frame,items,rows) if lang!='original' else (frame,[])
+                        # Keep original OCR regions editable even if overlay placement failed.
+                        if lang!='original':
+                            translated={id(r):v for r,v,t in items}
+                            for row in rows:
+                                t=row['text']
+                                if HAN.search(t) or id(row) in translated:
+                                    box=rect(row,*frame.size)
+                                    if not any(src==t and l<=box[0] and top<=box[1] and r>=box[2] and b>=box[3]
+                                               for (l,top,r,b),src,_ in hits):
+                                        hits.append((box,t,translated.get(id(row)) or t))
                         with self.lock: current=self.refresh_id
                         if refresh==current:
                             self.events.put(('frame',dev,composite,hits,refresh,'Подключено: '+dev+warning))
@@ -135,7 +154,7 @@ class App:
                     _,dev,frame,hits,rev,status=event
                     if rev!=self.refresh_id: continue
                     self.device=dev; self.frame=frame; self.hits=hits; self.base_status=status
-                    self.state.set(status); self.draw()
+                    self.state.set(status); self.draw(); self.help.refresh()
         except queue.Empty: pass
         if not self.stop.is_set(): self.root.after(75,self.poll)
     def draw(self):
@@ -149,13 +168,23 @@ class App:
         else:
             self.canvas.coords(self.image_id,ox,oy); self.canvas.itemconfigure(self.image_id,image=photo)
         self.photo=photo
-    def hover(self,event):
+        if hasattr(self,'help'): self.help.refresh()
+    def hit_at(self,px,py):
         if not self.frame: return
-        x=(event.x-self.offset[0])/self.scale; y=(event.y-self.offset[1])/self.scale
-        for (l,t,r,b),source,translation in self.hits:
+        x=(px-self.offset[0])/self.scale; y=(py-self.offset[1])/self.scale
+        for hit in self.hits:
+            (l,t,r,b),source,translation=hit
             if l<=x<=r and t<=y<=b:
-                self.state.set(source+'  →  '+translation); return
-        self.state.set(self.base_status)
+                return hit
+        return None
+    def edit(self,event):
+        hit=self.hit_at(event.x,event.y)
+        if hit and self.lang.get() in ('ru','en'):
+            self.help.leave()
+            _,source,translation=hit
+            dialog=EditTranslation(self.root,source,self.lang.get(),translation)
+            if dialog.result: self.change()
+        return 'break'
     def send(self,args):
         dev=self.device
         if dev:
@@ -174,15 +203,16 @@ class App:
                 with self.lock: rev=self.refresh_id
                 self.events.put(('error',str(e),rev))
     def click(self,event):
+        self.help.leave()
         self.canvas.focus_set()
         if self.frame is None: return
         x=int((event.x-self.offset[0])/self.scale); y=int((event.y-self.offset[1])/self.scale)
         if 0<=x<self.frame.width and 0<=y<self.frame.height: self.send(['tap',str(x),str(y)])
-    def key(self,k): self.send(['keyevent','KEYCODE_'+k]); self.canvas.focus_set()
+    def key(self,k): self.help.leave(); self.send(['keyevent','KEYCODE_'+k]); self.canvas.focus_set()
     def keyboard(self,e):
         keys={'Up':'DPAD_UP','Down':'DPAD_DOWN','Left':'DPAD_LEFT','Right':'DPAD_RIGHT','Return':'DPAD_CENTER','Escape':'BACK','Home':'HOME','BackSpace':'BACK'}
         if e.keysym in keys: self.key(keys[e.keysym]); return 'break'
-    def close(self): self.stop.set(); self.wake.set(); self.root.destroy()
+    def close(self): self.help.leave(); self.stop.set(); self.wake.set(); self.root.destroy()
     def main(self): self.root.mainloop()
 
 if __name__=='__main__': App().main()
