@@ -118,7 +118,7 @@ class App:
                                 if val and HAN.search(val): val=None
                                 # Short labels and Latin abbreviations require an exact dictionary match.
                                 if not val and count==0: continue
-                                if not val and count==1:
+                                if not val and count==1 and not (lang=='ru' and ui_translate(t,'en')[0]):
                                     diagnostic('unknown_single',lang,t,confidence=row.get('confidence'))
                                     continue
                                 if val and count==1 and row.get('confidence',1)<.45:
@@ -141,6 +141,9 @@ class App:
                             if auto: items=[(r,v or cache.get(lang+'|'+t),t) for r,v,t in items]
                         for r,v,t in items:
                             if not v or HAN.search(v): diagnostic('untranslated',lang,t,confidence=r.get('confidence'))
+                        # Keep known English labels readable if Russian translation is unavailable.
+                        if lang=='ru':
+                            items=[(r,v if v and not HAN.search(v) else ui_translate(t,'en')[0],t) for r,v,t in items]
                         items=[(r,v,t) for r,v,t in items if v and not HAN.search(v)]
                         composite,hits=render(frame,items,rows) if lang!='original' else (frame,[])
                         # Keep original OCR regions editable even if overlay placement failed.
