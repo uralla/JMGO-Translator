@@ -3,12 +3,23 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import ttk
 from PIL import Image, ImageTk, ImageChops, ImageStat
-from dictionary import ui_translate
+from dictionary import ui_translate, DB
 from overlay import render, rect
 from hover_help import HoverHelp, EditTranslation
 
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / 'translation-cache.json'
+DIAGNOSTICS = ROOT / 'translation-diagnostics.jsonl'
+logged = set()
+
+def diagnostic(kind, lang, text, **fields):
+    key = (kind, lang, text)
+    if key in logged: return
+    try:
+        with DIAGNOSTICS.open('a', encoding='utf-8') as stream:
+            stream.write(json.dumps({'kind':kind, 'lang':lang, 'text':text, **fields}, ensure_ascii=False)+'\n')
+        logged.add(key)
+    except OSError: pass
 HAN = re.compile(r'[\u3400-\u9fff]')
 try: cache = json.loads(CACHE.read_text())
 except (OSError, ValueError): cache = {}
@@ -96,15 +107,23 @@ class App:
                         if lang!='original':
                             self.events.put(('status',refresh,'Распознавание и перевод…'))
                             path.write_bytes(raw)
-                            rows=json.loads(run([str(ROOT/'vision'),str(path)],timeout=30))
+                            try:
+                                rows=json.loads(run([str(ROOT/'vision'),str(path)],timeout=30))
+                            except Exception as e:
+                                diagnostic('ocr_error',lang,str(e),stderr=getattr(e,'stderr',b'').decode('utf-8','replace') if isinstance(getattr(e,'stderr',None),bytes) else '')
+                                raise
                             for row in rows:
                                 t=row['text']; count=len(HAN.findall(t))
                                 val,method=ui_translate(t,lang)
                                 if val and HAN.search(val): val=None
                                 # Short labels and Latin abbreviations require an exact dictionary match.
                                 if not val and count==0: continue
-                                if not val and count==1: continue
-                                if val and count==1 and row.get('confidence',1)<.45: continue
+                                if not val and count==1:
+                                    diagnostic('unknown_single',lang,t,confidence=row.get('confidence'))
+                                    continue
+                                if val and count==1 and row.get('confidence',1)<.45:
+                                    diagnostic('low_confidence',lang,t,confidence=row.get('confidence'))
+                                    continue
                                 if not val and auto and row.get('confidence',1)>=.38:
                                     val=cache.get(lang+'|'+t)
                                     if not val: pending.append(t)
@@ -116,8 +135,12 @@ class App:
                                         if v and not HAN.search(v): cache[lang+'|'+k]=v
                                     temp=CACHE.with_suffix('.tmp'); temp.write_text(json.dumps(cache,ensure_ascii=False,indent=2)); temp.replace(CACHE)
                                     if len(out)<len(set(pending)): warning='; часть строк не переведена'
-                                except Exception as e: warning='; автоперевод недоступен: '+str(e)[:100]
+                                except Exception as e:
+                                    warning='; автоперевод недоступен: '+str(e)[:100]
+                                    diagnostic('translation_error',lang,str(e),stderr=getattr(e,'stderr',b'').decode('utf-8','replace') if isinstance(getattr(e,'stderr',None),bytes) else '')
                             if auto: items=[(r,v or cache.get(lang+'|'+t),t) for r,v,t in items]
+                        for r,v,t in items:
+                            if not v or HAN.search(v): diagnostic('untranslated',lang,t,confidence=r.get('confidence'))
                         items=[(r,v,t) for r,v,t in items if v and not HAN.search(v)]
                         composite,hits=render(frame,items,rows) if lang!='original' else (frame,[])
                         # Keep original OCR regions editable even if overlay placement failed.
@@ -132,7 +155,7 @@ class App:
                                         hits.append((box,t,translated.get(id(row)) or t))
                         with self.lock: current=self.refresh_id
                         if refresh==current:
-                            self.events.put(('frame',dev,composite,hits,refresh,'Подключено: '+dev+warning))
+                            self.events.put(('frame',dev,composite,hits,refresh,'Подключено: '+dev+'; словарь: '+str(len(DB))+warning))
                             last_thumb=thumb; last_rev=refresh
                 except Exception as e:
                     dev=None; last_thumb=None; self.events.put(('error',str(e),refresh))
