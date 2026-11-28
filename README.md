@@ -42,10 +42,10 @@ brew install --cask android-platform-tools
 
 git clone https://github.com/uralla/JMGO-Translator.git
 cd JMGO-Translator
-bash setup.sh
+./setup.sh
 ```
 
-If pip cannot reach PyPI, retry with a trusted package index using `PIP_INDEX_URL=... bash setup.sh`.
+The installer skips downloading Pillow when a compatible version is already installed. If PyPI fails, it automatically tries the Tsinghua HTTPS mirror, with a 5-second socket timeout and no connection retries. To use a specific trusted index instead, run `PIP_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple ./setup.sh`. An explicit index overrides the automatic fallback.
 
 For automatic translation, open **System Settings → General → Language & Region → Translation Languages** on the Mac. Download Simplified Chinese, Russian and English. Without installed language models, the dictionary still works.
 
@@ -61,7 +61,7 @@ Do not assume the wireless port is 5555. The pairing and connection ports may be
 ## Run
 
 ```bash
-bash start.sh
+./start.sh
 ```
 
 Enter your projector's IP address in the top field and click the refresh/connect button (Обновить / подключить). Alternatively, start with the environment variable `JMGO_IP` set to the projector IP.
