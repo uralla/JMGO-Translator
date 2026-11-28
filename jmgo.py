@@ -3,7 +3,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import ttk
 from PIL import Image, ImageTk, ImageChops, ImageStat
-from dictionary import ui_translate, DB
+from dictionary import ui_translate, DB, automatic_candidate, display_label, ocr_text
 from overlay import render, rect
 from hover_help import HoverHelp, EditTranslation
 
@@ -121,12 +121,10 @@ class App:
                                 if not val and count==1 and not (lang=='ru' and ui_translate(t,'en')[0]):
                                     diagnostic('unknown_single',lang,t,confidence=row.get('confidence'))
                                     continue
-                                if val and count==1 and row.get('confidence',1)<.45:
-                                    diagnostic('low_confidence',lang,t,confidence=row.get('confidence'))
-                                    continue
-                                if not val and auto and row.get('confidence',1)>=.38:
-                                    val=cache.get(lang+'|'+t)
-                                    if not val: pending.append(t)
+                                if not val and auto and automatic_candidate(t,row.get('confidence',1)):
+                                    cleaned=ocr_text(t)
+                                    val=cache.get(lang+'|'+cleaned) or cache.get(lang+'|'+t)
+                                    if not val: pending.append(cleaned)
                                 items.append((row,val,t))
                             if pending:
                                 try:
@@ -138,14 +136,15 @@ class App:
                                 except Exception as e:
                                     warning='; автоперевод недоступен: '+str(e)[:100]
                                     diagnostic('translation_error',lang,str(e),stderr=getattr(e,'stderr',b'').decode('utf-8','replace') if isinstance(getattr(e,'stderr',None),bytes) else '')
-                            if auto: items=[(r,v or cache.get(lang+'|'+t),t) for r,v,t in items]
+                            if auto: items=[(r,v or cache.get(lang+'|'+ocr_text(t)) or cache.get(lang+'|'+t),t) for r,v,t in items]
                         for r,v,t in items:
                             if not v or HAN.search(v): diagnostic('untranslated',lang,t,confidence=r.get('confidence'))
                         # Keep known English labels readable if Russian translation is unavailable.
                         if lang=='ru':
                             items=[(r,v if v and not HAN.search(v) else ui_translate(t,'en')[0],t) for r,v,t in items]
                         items=[(r,v,t) for r,v,t in items if v and not HAN.search(v)]
-                        composite,hits=render(frame,items,rows) if lang!='original' else (frame,[])
+                        render_items=[(r,display_label(t,v),t) for r,v,t in items]
+                        composite,hits=render(frame,render_items,rows) if lang!='original' else (frame,[])
                         # Keep original OCR regions editable even if overlay placement failed.
                         if lang!='original':
                             translated={id(r):v for r,v,t in items}

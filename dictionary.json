@@ -623,6 +623,46 @@
       "en": "Clarity",
       "ru_full": "Чёткость изображения",
       "en_full": "Picture clarity"
+    },
+    "平滑渐变": {
+      "ru": "Сглаж. градиентов",
+      "en": "Smooth gradation",
+      "ru_full": "Сглаживание цветовых градиентов",
+      "en_full": "Smooth gradation",
+      "ru_help": "Уменьшает заметность полос и ступенчатых переходов между близкими оттенками. Сильная обработка может скрывать мелкую текстуру.",
+      "en_help": "Reduces visible banding between nearby shades. Strong processing may remove fine texture.",
+      "ru_tip": "Для качественного кино начните с Выкл. или Низ.; сравните плавные переходы на небе и в тенях.",
+      "en_tip": "Start with Off or Low for high-quality film; compare smooth gradients in skies and shadows."
+    },
+    "键确认": {
+      "ru": "Подтвердить",
+      "en": "Confirm",
+      "ru_full": "Нажать кнопку для подтверждения",
+      "en_full": "Press the button to confirm"
+    },
+    "键撤销操作": {
+      "ru": "Отмена",
+      "en": "Undo",
+      "ru_full": "Отменить действие кнопкой",
+      "en_full": "Press the button to undo"
+    },
+    "键返回": {
+      "ru": "Назад",
+      "en": "Back",
+      "ru_full": "Нажать кнопку возврата",
+      "en_full": "Press the back button"
+    },
+    "长按": {
+      "ru": "Удерж.",
+      "en": "Hold",
+      "ru_full": "Нажать и удерживать",
+      "en_full": "Press and hold"
+    },
+    "ok键确认|长按目键撤销操作|2键返回": {
+      "ru": "OK: выбор · Меню (удерж.): отмена · Назад",
+      "en": "OK: confirm · Hold Menu: undo · Back",
+      "ru_full": "OK — подтвердить; удерживать Меню — отменить действие; Назад — вернуться",
+      "en_full": "OK to confirm; hold Menu to undo; Back to return"
     }
   },
   "aliases": {

@@ -40,9 +40,34 @@ except FileNotFoundError:
     USER = {}
 USER_LOCK = RLock()
 
+# OCR sometimes includes UI ornaments in the same recognition box.
+OCR_EDGE = "｜|♥♡✓✔☑✅ "
+CHECK_VALUES = {"低", "中", "高", "关闭", "开启", "开", "关"}
+
+def ocr_text(text):
+    return text.strip(OCR_EDGE)
+
 def canonical_key(text):
     key = normalize(text)
-    return ALL_ALIASES.get(key, key)
+    canonical = ALL_ALIASES.get(key, key)
+    if canonical in DB or canonical in USER:
+        return canonical
+    cleaned = normalize(ocr_text(text))
+    candidate = ALL_ALIASES.get(cleaned, cleaned)
+    if candidate in DB or candidate in USER:
+        return candidate
+    return canonical
+
+def display_label(text, translation):
+    # On JMGO the tick-in-circle is sometimes recognized as a heart.
+    # Preserve the selected-value marker when the known value shares its OCR box.
+    if translation and text.lstrip().startswith(("♥", "✓", "✔", "☑", "✅")) and canonical_key(text) in CHECK_VALUES:
+        return "✓ " + translation
+    return translation
+
+def automatic_candidate(text, confidence):
+    cleaned = ocr_text(text)
+    return len(re.findall(r"[\u3400-\u9fff]", cleaned)) >= 2 and confidence >= .30
 
 def entry_for(text):
     key = normalize(text)
@@ -81,7 +106,7 @@ def translate(text, lang="ru", fuzzy=True):
     if lang == "original":
         return text, "original"
     key = normalize(text)
-    canonical = ALL_ALIASES.get(key, key)
+    canonical = canonical_key(text)
     value = entry_for(text).get(lang)
     if value:
         return value, "alias" if canonical != key else "exact"
