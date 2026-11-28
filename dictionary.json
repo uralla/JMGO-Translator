@@ -9,8 +9,10 @@
       "en": "Projection"
     },
     "画面校正": {
-      "ru": "Проекция",
-      "en": "Projection"
+      "ru": "Геометрия",
+      "en": "Geometry",
+      "ru_full": "Коррекция геометрии изображения",
+      "en_full": "Image geometry correction"
     },
     "图像与显示": {
       "ru": "Изображение",
@@ -45,12 +47,20 @@
       "en": "General"
     },
     "信号源": {
-      "ru": "Источник сигнала",
-      "en": "Input source"
+      "ru": "Вход",
+      "en": "Input",
+      "ru_full": "Источник сигнала",
+      "en_full": "Input source"
     },
     "对焦": {
       "ru": "Фокусировка",
-      "en": "Focus"
+      "en": "Focus",
+      "ru_full": "Фокусировка объектива",
+      "en_full": "Lens focus",
+      "ru_help": "Настраивает оптическую резкость на поверхности экрана.",
+      "ru_tip": "Проверьте мелкий текст в центре и по краям.",
+      "en_help": "Adjusts optical focus on the screen.",
+      "en_tip": "Check small text in the center and at the edges."
     },
     "对焦设置": {
       "ru": "Фокусировка",
@@ -65,12 +75,24 @@
       "en": "Manual focus"
     },
     "自动梯校": {
-      "ru": "Автокоррекция",
-      "en": "Auto keystone"
+      "ru": "Авт. трапеция",
+      "en": "Auto keystone",
+      "ru_full": "Автоматическая коррекция трапеции",
+      "en_full": "Automatic keystone correction",
+      "ru_help": "Исправляет геометрию при наклонной проекции. Цифровая коррекция может уменьшать полезное разрешение.",
+      "ru_tip": "По возможности выровняйте проектор физически.",
+      "en_help": "Corrects geometry for angled projection; digital correction can reduce effective resolution.",
+      "en_tip": "Align the projector physically where practical."
     },
     "手动梯校": {
-      "ru": "Ручная коррекция",
-      "en": "Manual keystone"
+      "ru": "Руч. трапеция",
+      "en": "Manual keystone",
+      "ru_full": "Ручная коррекция трапеции",
+      "en_full": "Manual keystone correction",
+      "ru_help": "Позволяет вручную выровнять углы изображения.",
+      "ru_tip": "Используйте минимально необходимую коррекцию.",
+      "en_help": "Manually aligns image corners.",
+      "en_tip": "Use the minimum correction needed."
     },
     "自动梯形校正": {
       "ru": "Автокоррекция геометрии",
@@ -82,23 +104,29 @@
     },
     "空间画面记忆": {
       "ru": "Память экрана",
-      "en": "Screen position memory"
+      "en": "Screen memory",
+      "ru_full": "Память положения изображения",
+      "en_full": "Screen position memory"
     },
     "画面记忆": {
       "ru": "Память экрана",
       "en": "Screen memory"
     },
     "位移缩放": {
-      "ru": "Сдвиг и масштаб",
-      "en": "Shift & zoom"
+      "ru": "Сдвиг/зум",
+      "en": "Shift/zoom",
+      "ru_full": "Сдвиг и масштаб изображения",
+      "en_full": "Image shift and zoom"
     },
     "ai画面定位": {
       "ru": "AI-позиция",
       "en": "AI positioning"
     },
     "蓝牙与配件": {
-      "ru": "Bluetooth и аксессуары",
-      "en": "Bluetooth & accessories"
+      "ru": "Bluetooth",
+      "en": "Bluetooth",
+      "ru_full": "Bluetooth и аксессуары",
+      "en_full": "Bluetooth & accessories"
     },
     "蓝牙": {
       "ru": "Bluetooth",
@@ -117,16 +145,30 @@
       "en": "JMGO settings"
     },
     "光源亮度": {
-      "ru": "Яркость лазера",
-      "en": "Laser brightness"
+      "ru": "Ярк. лазера",
+      "en": "Laser output",
+      "ru_full": "Яркость источника света",
+      "en_full": "Light source output",
+      "ru_help": "Изменяет световой поток проектора и комфорт просмотра.",
+      "ru_tip": "Подберите под размер экрана и освещение; для HDR может требоваться больше света.",
+      "en_help": "Changes projector light output and viewing comfort.",
+      "en_tip": "Match screen size and ambient light; HDR may need more output."
     },
     "图像模式": {
-      "ru": "Режим изображения",
-      "en": "Picture mode"
+      "ru": "Режим изобр.",
+      "en": "Picture mode",
+      "ru_full": "Режим изображения",
+      "en_full": "Picture mode",
+      "ru_help": "Набор предустановок яркости, цвета и обработки.",
+      "ru_tip": "Для кино начните с Кино или Filmmaker, если доступны.",
+      "en_help": "Preset of brightness, color and processing settings.",
+      "en_tip": "Start with Cinema or Filmmaker if available."
     },
     "光学无损": {
-      "ru": "Оптика без потерь",
-      "en": "Lossless optics"
+      "ru": "Оптика",
+      "en": "Optics",
+      "ru_full": "Оптический режим без потерь",
+      "en_full": "Lossless optical mode"
     },
     "画面复原": {
       "ru": "Сброс экрана",
@@ -141,32 +183,62 @@
       "en": "Screen alignment"
     },
     "画面智能补偿": {
-      "ru": "MEMC",
-      "en": "MEMC"
+      "ru": "Умная корр.",
+      "en": "Smart adjust",
+      "ru_full": "Интеллектуальная коррекция изображения",
+      "en_full": "Smart picture adjustment"
     },
     "画面智能平整": {
-      "ru": "Выравнивание экрана",
-      "en": "Screen correction"
+      "ru": "Выравнивание",
+      "en": "Screen align",
+      "ru_full": "Интеллектуальное выравнивание изображения",
+      "en_full": "Smart screen alignment"
     },
     "画面边缘平整": {
-      "ru": "Выравнивание краёв",
-      "en": "Edge correction"
+      "ru": "Корр. краёв",
+      "en": "Edge adjust",
+      "ru_full": "Выравнивание краёв изображения",
+      "en_full": "Image edge adjustment"
     },
     "低延迟模式": {
-      "ru": "Низкая задержка",
-      "en": "Low latency"
+      "ru": "Низ. задержка",
+      "en": "Low latency",
+      "ru_full": "Режим низкой задержки",
+      "en_full": "Low latency mode",
+      "ru_help": "Уменьшает задержку обработки; часть улучшений изображения может отключаться.",
+      "ru_tip": "Полезно для игр; для кино необязательно.",
+      "en_help": "Reduces processing latency and may disable enhancements.",
+      "en_tip": "Useful for gaming; optional for film."
     },
     "动态对比度": {
-      "ru": "Динамический контраст",
-      "en": "Dynamic contrast"
+      "ru": "Динам. контраст",
+      "en": "Dynamic contrast",
+      "ru_full": "Динамическая контрастность",
+      "en_full": "Dynamic contrast",
+      "ru_help": "Меняет тональную передачу в зависимости от сцены. Может скрывать детали в тенях и светах.",
+      "ru_tip": "Начните с Выкл.; сравните тёмные сцены.",
+      "en_help": "Adjusts tonal rendering by scene; may obscure shadow or highlight detail.",
+      "en_tip": "Start with Off and compare dark scenes."
     },
     "图像降噪": {
-      "ru": "Шумоподавление",
-      "en": "Noise reduction"
+      "ru": "Шумоподавл.",
+      "en": "Noise reduction",
+      "ru_full": "Шумоподавление изображения",
+      "en_full": "Picture noise reduction",
+      "ru_help": "Сглаживает шум, иногда вместе с мелкой текстурой и плёночным зерном.",
+      "ru_tip": "Для чистого источника начните с Выкл.",
+      "en_help": "Reduces noise but may remove fine texture and film grain.",
+      "en_tip": "Start with Off for clean content."
     },
     "画面动态降噪": {
-      "ru": "Динамическое шумоподавление",
-      "en": "Dynamic noise reduction"
+      "ru": "Динам. шумоподавл.",
+      "en": "Temporal NR",
+      "ru_full": "Динамическое шумоподавление",
+      "en_full": "Temporal noise reduction",
+      "ru_help": "Обычно использует соседние кадры для подавления шума; возможны шлейфы.",
+      "ru_tip": "Для качественного фильма начните с Выкл.",
+      "en_help": "Typically uses neighboring frames to suppress noise; may cause smearing.",
+      "en_tip": "Start with Off for high-quality film."
     },
     "游戏模式": {
       "ru": "Режим игры",
@@ -181,8 +253,10 @@
       "en": "Connected"
     },
     "恢复默认": {
-      "ru": "По умолчанию",
-      "en": "Restore defaults"
+      "ru": "Сброс",
+      "en": "Reset",
+      "ru_full": "Восстановить значения по умолчанию",
+      "en_full": "Restore defaults"
     },
     "遥控器": {
       "ru": "Пульт",
@@ -201,24 +275,354 @@
       "en": "AI screen alignment"
     },
     "低": {
-      "ru": "Низкий",
-      "en": "Low"
+      "ru": "Низ.",
+      "en": "Low",
+      "ru_full": "Низкий уровень",
+      "en_full": "Low level"
     },
     "高": {
-      "ru": "Высокий",
-      "en": "High"
+      "ru": "Выс.",
+      "en": "High",
+      "ru_full": "Высокий уровень",
+      "en_full": "High level"
     },
     "中": {
-      "ru": "Средний",
-      "en": "Medium"
+      "ru": "Сред.",
+      "en": "Med.",
+      "ru_full": "Средний уровень",
+      "en_full": "Medium level"
     },
     "关闭": {
-      "ru": "Выключено",
-      "en": "Off"
+      "ru": "Выкл.",
+      "en": "Off",
+      "ru_full": "Выключено",
+      "en_full": "Off"
     },
     "开启": {
-      "ru": "Включено",
-      "en": "On"
+      "ru": "Вкл.",
+      "en": "On",
+      "ru_full": "Включено",
+      "en_full": "On"
+    },
+    "运动补偿": {
+      "ru": "MEMC",
+      "en": "MEMC",
+      "ru_full": "Компенсация движения (MEMC)",
+      "en_full": "Motion estimation and compensation",
+      "ru_help": "Интерполяция кадров для более плавного движения. Может менять характер движения в кино и создавать артефакты.",
+      "ru_tip": "Для кино начните с Выкл.; для спорта можно попробовать Низ.",
+      "en_help": "Interpolates frames for smoother motion; can alter film cadence or create artifacts.",
+      "en_tip": "Start with Off for film; try Low for sports."
+    },
+    "色温": {
+      "ru": "Цвет. темп.",
+      "en": "Color temp.",
+      "ru_full": "Цветовая температура",
+      "en_full": "Color temperature",
+      "ru_help": "Определяет оттенок нейтрального белого и серого. D65 — стандартная точка белого для домашнего видео.",
+      "ru_tip": "Попробуйте тёплый или нейтральный режим. Точность D65 проверяется прибором.",
+      "en_help": "Determines the tint of neutral white and gray. D65 is the reference white for home video.",
+      "en_tip": "Try Warm or Neutral; measuring D65 requires an instrument."
+    },
+    "白平衡": {
+      "ru": "Баланс бел.",
+      "en": "White balance",
+      "ru_full": "Баланс белого",
+      "en_full": "White balance",
+      "ru_help": "Регулирует соотношение RGB для нейтральных оттенков серого.",
+      "ru_tip": "Не меняйте поканальные значения без измерений.",
+      "en_help": "Adjusts RGB balance for neutral grayscale.",
+      "en_tip": "Leave individual channels unchanged without measurements."
+    },
+    "亮度": {
+      "ru": "Яркость",
+      "en": "Brightness",
+      "ru_full": "Яркость изображения",
+      "en_full": "Picture brightness",
+      "ru_help": "В видеонастройках часто управляет уровнем чёрного, но назначение зависит от устройства.",
+      "ru_tip": "Проверьте шкалой околочёрных оттенков; не путайте с мощностью лазера.",
+      "en_help": "Often controls black level, but implementation varies.",
+      "en_tip": "Use a near-black pattern; distinguish from laser output."
+    },
+    "对比度": {
+      "ru": "Контраст",
+      "en": "Contrast",
+      "ru_full": "Контрастность",
+      "en_full": "Contrast",
+      "ru_help": "В видеонастройках обычно регулирует уровень светлых участков; чрезмерное значение может обрезать детали.",
+      "ru_tip": "Проверьте шкалу околобелых оттенков.",
+      "en_help": "Usually controls white level; excess may clip highlights.",
+      "en_tip": "Check a near-white test pattern."
+    },
+    "饱和度": {
+      "ru": "Насыщенность",
+      "en": "Saturation",
+      "ru_full": "Насыщенность цвета",
+      "en_full": "Color saturation",
+      "ru_help": "Изменяет интенсивность цветов.",
+      "ru_tip": "Начните со штатного значения; сравните оттенки кожи.",
+      "en_help": "Changes color intensity.",
+      "en_tip": "Start at default and check skin tones."
+    },
+    "色调": {
+      "ru": "Оттенок",
+      "en": "Tint",
+      "ru_full": "Цветовой тон",
+      "en_full": "Hue / tint",
+      "ru_help": "Меняет оттенки цветов; точное действие зависит от реализации.",
+      "ru_tip": "Оставьте нейтральное значение без измерений.",
+      "en_help": "Shifts color hues; exact behavior varies.",
+      "en_tip": "Keep neutral without measurements."
+    },
+    "锐度": {
+      "ru": "Резкость",
+      "en": "Sharpness",
+      "ru_full": "Электронная резкость",
+      "en_full": "Electronic sharpness",
+      "ru_help": "Усиление границ не добавляет оптического разрешения; может создавать ореолы.",
+      "ru_tip": "Выберите нейтральное значение по тестовой сетке, не обязательно ноль.",
+      "en_help": "Edge enhancement does not add optical resolution and can create halos.",
+      "en_tip": "Find the neutral setting with a test pattern; it need not be zero."
+    },
+    "伽马": {
+      "ru": "Гамма",
+      "en": "Gamma",
+      "ru_full": "Гамма (SDR)",
+      "en_full": "Gamma (SDR)",
+      "ru_help": "Определяет яркость средних тонов SDR. Большая гамма обычно затемняет средние тона.",
+      "ru_tip": "Для тёмной комнаты сравните 2,2 и 2,4, если доступны; HDR настраивается иначе.",
+      "en_help": "Controls SDR midtones; higher gamma generally darkens them.",
+      "en_tip": "Compare 2.2 and 2.4 in a dark room if offered; HDR is different."
+    },
+    "hdr": {
+      "ru": "HDR",
+      "en": "HDR",
+      "ru_full": "Расширенный динамический диапазон (HDR)",
+      "en_full": "High dynamic range (HDR)",
+      "ru_help": "HDR передаёт расширенный диапазон яркости. Проектор адаптирует сигнал к своему световому потоку.",
+      "ru_tip": "Сохраняйте HDR для HDR-источников; настройте отдельно от SDR.",
+      "en_help": "HDR carries expanded luminance range; a projector adapts it to its output.",
+      "en_tip": "Keep HDR for HDR sources and configure separately from SDR."
+    },
+    "hdr模式": {
+      "ru": "HDR",
+      "en": "HDR",
+      "ru_full": "Режим HDR",
+      "en_full": "HDR mode",
+      "ru_help": "Определяет обработку HDR-сигнала. Доступные режимы зависят от прошивки.",
+      "ru_tip": "Начните с Авто, если доступно; проверьте детали светов.",
+      "en_help": "Controls HDR processing; available modes depend on firmware.",
+      "en_tip": "Start with Auto if available; check highlight detail."
+    },
+    "色域": {
+      "ru": "Цвет. охват",
+      "en": "Color gamut",
+      "ru_full": "Цветовой охват",
+      "en_full": "Color gamut",
+      "ru_help": "Диапазон воспроизводимых цветов. SDR обычно использует Rec.709, HDR может содержать более широкий охват.",
+      "ru_tip": "Авто или соответствие источнику предпочтительнее принудительного расширения.",
+      "en_help": "Range of reproducible colors. SDR usually uses Rec.709; HDR may use wider colors.",
+      "en_tip": "Prefer Auto or source matching over forced expansion."
+    },
+    "色彩空间": {
+      "ru": "Цвет. простр.",
+      "en": "Color space",
+      "ru_full": "Цветовое пространство",
+      "en_full": "Color space",
+      "ru_help": "Определяет интерпретацию цветовых координат сигнала.",
+      "ru_tip": "Начните с Авто, если режим правильно определяет источник.",
+      "en_help": "Defines interpretation of signal color coordinates.",
+      "en_tip": "Start with Auto if it correctly detects the source."
+    },
+    "色彩增强": {
+      "ru": "Усил. цвета",
+      "en": "Color boost",
+      "ru_full": "Усиление цвета",
+      "en_full": "Color enhancement",
+      "ru_help": "Дополнительная обработка насыщенности или цветового контраста.",
+      "ru_tip": "Начните с Выкл. для естественной картинки.",
+      "en_help": "Additional processing of saturation or color contrast.",
+      "en_tip": "Start with Off for a natural image."
+    },
+    "动态色彩": {
+      "ru": "Динам. цвет",
+      "en": "Dynamic color",
+      "ru_full": "Динамическая обработка цвета",
+      "en_full": "Dynamic color",
+      "ru_help": "Адаптивно меняет цвета в зависимости от изображения; точный алгоритм зависит от модели.",
+      "ru_tip": "Для кино сначала сравните с выключенным режимом.",
+      "en_help": "Adapts colors to content; exact algorithm varies.",
+      "en_tip": "Compare with Off first for film."
+    },
+    "局部对比度": {
+      "ru": "Лок. контраст",
+      "en": "Local contrast",
+      "ru_full": "Локальная контрастность",
+      "en_full": "Local contrast",
+      "ru_help": "Обработка контраста отдельных участков изображения; может менять исходные тональные отношения.",
+      "ru_tip": "Начните с Выкл. или минимального уровня.",
+      "en_help": "Processes contrast in local areas and may alter tonal relationships.",
+      "en_tip": "Start with Off or the minimum level."
+    },
+    "色彩管理": {
+      "ru": "Упр. цветом",
+      "en": "CMS",
+      "ru_full": "Система управления цветом (CMS)",
+      "en_full": "Color management system (CMS)",
+      "ru_help": "Настраивает отдельные цвета, обычно их тон, насыщенность и яркость.",
+      "ru_tip": "Не корректируйте без подходящего измерительного прибора.",
+      "en_help": "Adjusts individual colors, typically hue, saturation and luminance.",
+      "en_tip": "Do not adjust without a suitable measurement instrument."
+    },
+    "色彩校准": {
+      "ru": "Калибр. цвета",
+      "en": "Color calibration",
+      "ru_full": "Калибровка цвета",
+      "en_full": "Color calibration",
+      "ru_help": "Настройки для приближения цветопередачи к эталону.",
+      "ru_tip": "Для точной настройки нужен прибор и тестовые сигналы.",
+      "en_help": "Controls for matching a color reference.",
+      "en_tip": "Accurate adjustment requires an instrument and test signals."
+    },
+    "dolbyvision": {
+      "ru": "Dolby Vision",
+      "en": "Dolby Vision",
+      "ru_full": "Dolby Vision",
+      "en_full": "Dolby Vision",
+      "ru_help": "Формат HDR с метаданными, помогающими адаптировать яркость к дисплею.",
+      "ru_tip": "Сравните доступные режимы для тёмной комнаты на Dolby Vision-материале.",
+      "en_help": "HDR format with metadata for adapting luminance to the display.",
+      "en_tip": "Compare available dark-room modes using Dolby Vision content."
+    },
+    "动态色调映射": {
+      "ru": "Динам. тон-маппинг",
+      "en": "Dynamic tone map",
+      "ru_full": "Динамическое тональное отображение HDR",
+      "en_full": "Dynamic HDR tone mapping",
+      "ru_help": "Адаптирует яркость HDR к возможностям проектора, иногда по сценам или кадрам.",
+      "ru_tip": "Сравните яркие сцены и детали теней; универсального значения нет.",
+      "en_help": "Adapts HDR luminance to projector capability, sometimes scene by scene or frame by frame.",
+      "en_tip": "Compare bright scenes and shadow detail; no universal value."
+    },
+    "开": {
+      "ru": "Вкл.",
+      "en": "On",
+      "ru_full": "Включено",
+      "en_full": "On"
+    },
+    "关": {
+      "ru": "Выкл.",
+      "en": "Off",
+      "ru_full": "Выключено",
+      "en_full": "Off"
+    },
+    "自动": {
+      "ru": "Авто",
+      "en": "Auto",
+      "ru_full": "Автоматический режим",
+      "en_full": "Automatic mode"
+    },
+    "标准": {
+      "ru": "Стандарт",
+      "en": "Standard",
+      "ru_full": "Стандартный режим",
+      "en_full": "Standard mode"
+    },
+    "电影": {
+      "ru": "Кино",
+      "en": "Cinema",
+      "ru_full": "Режим кино",
+      "en_full": "Cinema mode"
+    },
+    "影院": {
+      "ru": "Кино",
+      "en": "Cinema",
+      "ru_full": "Режим кинотеатра",
+      "en_full": "Cinema mode"
+    },
+    "电影模式": {
+      "ru": "Кино",
+      "en": "Cinema",
+      "ru_full": "Режим кино",
+      "en_full": "Cinema mode"
+    },
+    "鲜艳": {
+      "ru": "Яркий",
+      "en": "Vivid",
+      "ru_full": "Насыщенный режим",
+      "en_full": "Vivid mode"
+    },
+    "柔和": {
+      "ru": "Мягкий",
+      "en": "Soft",
+      "ru_full": "Мягкий режим",
+      "en_full": "Soft mode"
+    },
+    "自定义": {
+      "ru": "Свой",
+      "en": "Custom",
+      "ru_full": "Пользовательский режим",
+      "en_full": "Custom mode"
+    },
+    "用户": {
+      "ru": "Свой",
+      "en": "User",
+      "ru_full": "Пользовательский режим",
+      "en_full": "User mode"
+    },
+    "暖": {
+      "ru": "Тёплый",
+      "en": "Warm",
+      "ru_full": "Тёплая цветовая температура",
+      "en_full": "Warm color temperature"
+    },
+    "冷": {
+      "ru": "Холодный",
+      "en": "Cool",
+      "ru_full": "Холодная цветовая температура",
+      "en_full": "Cool color temperature"
+    },
+    "暖色": {
+      "ru": "Тёплый",
+      "en": "Warm",
+      "ru_full": "Тёплая цветовая температура",
+      "en_full": "Warm color temperature"
+    },
+    "冷色": {
+      "ru": "Холодный",
+      "en": "Cool",
+      "ru_full": "Холодная цветовая температура",
+      "en_full": "Cool color temperature"
+    },
+    "中性": {
+      "ru": "Нейтр.",
+      "en": "Neutral",
+      "ru_full": "Нейтральная цветовая температура",
+      "en_full": "Neutral color temperature"
+    },
+    "确定": {
+      "ru": "OK",
+      "en": "OK",
+      "ru_full": "Подтвердить",
+      "en_full": "Confirm"
+    },
+    "取消": {
+      "ru": "Отмена",
+      "en": "Cancel",
+      "ru_full": "Отмена",
+      "en_full": "Cancel"
+    },
+    "色彩": {
+      "ru": "Цвет",
+      "en": "Color",
+      "ru_full": "Цвет изображения",
+      "en_full": "Picture color"
+    },
+    "清晰度": {
+      "ru": "Чёткость",
+      "en": "Clarity",
+      "ru_full": "Чёткость изображения",
+      "en_full": "Picture clarity"
     }
   },
   "aliases": {
@@ -226,6 +630,24 @@
     "手动棉校": "手动梯校",
     "al画面定位": "ai画面定位",
     "凉设置": "设置",
-    "四产品建议": "产品建议"
-  }
+    "四产品建议": "产品建议",
+    "运动补偿设置": "运动补偿",
+    "动态对比": "动态对比度",
+    "颜色温度": "色温",
+    "图像锐度": "锐度",
+    "色彩饱和度": "饱和度",
+    "gamma": "伽马",
+    "降噪": "图像降噪",
+    "动态降噪": "画面动态降噪",
+    "自动梯形校正": "自动梯校",
+    "手动梯形校正": "手动梯校",
+    "对焦设置": "对焦",
+    "memc": "运动补偿",
+    "色温设置": "色温",
+    "画面模式": "图像模式"
+  },
+  "sources": [
+    "https://www.rtings.com/tv/learn/how-to-calibrate-your-tv",
+    "https://www.projectorcentral.com/Optimizing-Your-Projector-for-HDR.htm"
+  ]
 }
