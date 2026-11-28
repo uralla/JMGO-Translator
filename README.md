@@ -14,7 +14,9 @@ Some Chinese-market projectors have no usable English-language settings menu. On
 
 - Russian, English and original-screen modes.
 - Local Chinese OCR using Apple Vision.
-- A small curated projector terminology dictionary and optional Apple Translation fallback.
+- A curated projector terminology dictionary with concise labels and optional Apple Translation fallback.
+- Hover help: full translation, function description and cinema-oriented starting points.
+- Right-click dictionary editor; known single-character values are translated.
 - Persistent local translation cache.
 - Mouse, keyboard and on-screen remote controls.
 - ADB discovery on the local network, including dynamic wireless debugging ports.
@@ -64,25 +66,28 @@ bash start.sh
 
 Enter your projector's IP address in the top field and click the refresh/connect button (Обновить / подключить). Alternatively, start with the environment variable `JMGO_IP` set to the projector IP.
 
-Choose Russian, English or Original. Use the mouse or the arrow keys, Enter, Escape/Backspace and Home; the bottom buttons also emulate the remote. Some projector menus accept only directional input. Hover over translated labels to see the full translation.
+Choose Russian, English or Original. Use the mouse or the arrow keys, Enter, Escape/Backspace and Home; the bottom buttons also emulate the remote. Some projector menus accept only directional input. Hover over a recognized label for 700 ms to see its full translation, original Chinese text and, where available, a description and a cinema tip. Right-click (or Control-click on Mac) to edit the short label, full title, description and tip. User corrections are stored in `dictionary.user.json` and take precedence over bundled and cached translations.
 
 ## Privacy and safety
 
-Screenshots, OCR and translations are processed on the Mac. The translation cache stays local. The public repository does not include vendor APKs, extracted firmware dictionaries, device IPs or personal screenshots. If you have your own compatible dictionary from a previous installation, keep it in `dictionary.local.json` (ignored by Git).
+Screenshots, OCR and translations are processed on the Mac. The automatic translation cache and personal overrides stay local by default; reviewed terminology can be contributed to the public dictionary. The public repository does not include vendor APKs, extracted firmware dictionaries, device IPs or personal screenshots. If you have your own compatible dictionary from a previous installation, keep it in `dictionary.local.json` (ignored by Git).
 
 ADB provides powerful device access. Use it only on a trusted network, and disable wireless debugging when finished. The application does not automatically disable ADB or alter the firmware. Always check the original text before confirming destructive settings such as factory reset.
 
 ## Current status
 
-Version 0.2 is an experimental screenshot-based prototype, not a continuous scrcpy stream. Recognition and translation can be inaccurate; labels can be omitted if there is not enough room. Single-character Chinese labels may be skipped. Protected video may be black. Only the tested hardware/software combination is known to work; other models are unverified.
+Version 0.3 is an experimental screenshot-based prototype, not a continuous scrcpy stream. Recognition and translation can be inaccurate; labels can be omitted if there is not enough room. Known single-character labels are supported; unrecognized or low-confidence labels can still be skipped. Protected video may be black. Only the tested hardware/software combination is known to work; other models are unverified.
 
-Planned: better technical terminology (HDR, MEMC, optics), short-label recognition, user dictionary editor, active-menu translation, faster refresh and a convenient launch command.
+Planned: wider terminology coverage, active-menu translation, faster refresh and a convenient launch command.
+
+The reference notes describe general display principles, not verified firmware-specific behavior. Cinema tips are starting points, not measured JMGO calibration settings. See [RTINGS calibration guide](https://www.rtings.com/tv/learn/how-to-calibrate-your-tv) and [ProjectorCentral HDR guide](https://www.projectorcentral.com/Optimizing-Your-Projector-for-HDR.htm).
 
 ## Project layout
 
 - `jmgo.py` — GUI, device connection and capture/control loop.
 - `overlay.py` — text placement and frame rendering.
 - `dictionary.py` / `dictionary.json` — curated translation lookup.
+- `hover_help.py` — delayed reference tooltip and translation editor.
 - `vision.swift` — Apple Vision OCR.
 - `translation.swift` — local Apple Translation helper.
 - `setup.sh` / `start.sh` — installation and launch.
