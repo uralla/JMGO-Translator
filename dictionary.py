@@ -1,5 +1,6 @@
 """Local dictionary: curated public entries override an optional private dictionary."""
 import json, re, unicodedata
+from threading import RLock
 from pathlib import Path
 from difflib import SequenceMatcher
 
@@ -10,7 +11,11 @@ def normalize(text):
 
 def load(path):
     data = json.loads(path.read_text(encoding="utf-8"))
-    return data["entries"], data["aliases"]
+    entries = data.get("entries", {})
+    aliases = data.get("aliases", {})
+    if not isinstance(entries, dict) or not isinstance(aliases, dict):
+        raise ValueError(f"Invalid dictionary: {path.name}")
+    return {normalize(k): v for k, v in entries.items() if isinstance(v, dict)}, {normalize(k): normalize(v) for k,v in aliases.items() if isinstance(v,str)}
 
 PUBLIC, ALIASES = load(ROOT / "dictionary.json")
 try:
@@ -21,6 +26,46 @@ DB = {**LOCAL}
 for key, value in PUBLIC.items():
     DB[key] = {**DB.get(key, {}), **value}
 ALL_ALIASES = {**LOCAL_ALIASES, **ALIASES}
+USER_PATH = ROOT / "dictionary.user.json"
+try:
+    USER, _ = load(USER_PATH)
+except FileNotFoundError:
+    USER = {}
+USER_LOCK = RLock()
+
+def canonical_key(text):
+    key = normalize(text)
+    return ALL_ALIASES.get(key, key)
+
+def entry_for(text):
+    key = normalize(text)
+    canonical = canonical_key(text)
+    with USER_LOCK:
+        return {**DB.get(canonical, {}), **USER.get(canonical, {}), **USER.get(key, {})}
+
+def details(text, lang, fallback=None):
+    entry = entry_for(text)
+    short = entry.get(lang) or fallback or text
+    return {
+        "short": short,
+        "full": entry.get(lang + "_full") or short,
+        "help": entry.get(lang + "_help", ""),
+        "tip": entry.get(lang + "_tip", ""),
+    }
+
+def save_user(text, lang, short, full="", explanation="", tip=""):
+    if lang not in ("ru", "en") or not short.strip():
+        raise ValueError("A nonempty translation is required")
+    key = canonical_key(text)
+    with USER_LOCK:
+        updated = {**USER, key: {**USER.get(key, {}), lang: short.strip(),
+            lang+"_full": full.strip() or short.strip(),
+            lang+"_help": explanation.strip(), lang+"_tip": tip.strip()}}
+        temp = USER_PATH.with_suffix(".tmp")
+        temp.write_text(json.dumps({"entries": updated, "aliases": {}}, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+        temp.replace(USER_PATH)
+        USER.clear()
+        USER.update(updated)
 
 def ui_translate(text, lang):
     return translate(text, lang, fuzzy=False)
@@ -30,7 +75,7 @@ def translate(text, lang="ru", fuzzy=True):
         return text, "original"
     key = normalize(text)
     canonical = ALL_ALIASES.get(key, key)
-    value = DB.get(canonical, {}).get(lang)
+    value = entry_for(text).get(lang)
     if value:
         return value, "alias" if canonical != key else "exact"
     if fuzzy and len(key) >= 5 and re.search(r"[\u3400-\u9fff]", key):
