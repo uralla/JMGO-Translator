@@ -1,0 +1,3883 @@
+{
+  "aliases": {
+    "al画面定位": "ai画面定位",
+    "凉设置": "设置",
+    "四产品建议": "产品建议",
+    "手动棉校": "手动梯校",
+    "自动棉校": "自动梯校"
+  },
+  "entries": {
+    "%1$s-还需%2$s充满": {
+      "en": "%1$s - %2$s until fully charged"
+    },
+    "%1$s–结束日期": {
+      "en": "%1$s – End date",
+      "ru": "%1$s – дата окончания"
+    },
+    "%1$s分": {
+      "en": "%1$s minutes",
+      "ru": "%1$s мин."
+    },
+    "%1$s前": {
+      "en": "%1$s ago"
+    },
+    "%1$s已拒绝配对。": {
+      "en": "Attempt to pair with %1$s has been rejected. ",
+      "ru": "% 1 $s отказались от спаривания...."
+    },
+    "%1$s点": {
+      "en": "%1$s o'clock",
+      "ru": "%1$s ч."
+    },
+    "1.由于投影墙面不平整导致投影画面产生畸变时,可以通过坚果控app中的「画面智能平整」功能对画面进行辅助校正2.单击确认键,将跳转至坚果控app下载界面": {
+      "en": "1. When the projector image is distored due to an uneven wall surface, the image can be corrected with the Smart Screen Leveling finction in the JMGO app."
+    },
+    "1.通过此功能,系统将自动适配墙面颜色,以达到画面色彩平衡。2.画面将在最高亮度下进行调节,请勿移动机器。": {
+      "en": "1. Through this feature, the system will automatically adapt to the wall color to achieve color balance in the picture.\n2. The picture will be adjusted at maximum brightness; please do not move the device."
+    },
+    "1.静音/解除静音": {
+      "en": "1. Mute/Unmute"
+    },
+    "15分钟": {
+      "ru": "15 мин"
+    },
+    "1、通过打开个人热点共享将您的设备用作互联网接入点。2、周边设备可以通过wlan与您的设备连接,共享您的网络。": {
+      "en": "1. You can use your device as an Internet access point by enabling personal hotspot. \n2. Nearby devices can make use of your network by connecting to your device via WLAN.",
+      "ru": "можно использовать персональные горячие точки для использования вашего оборудования в качестве пункта доступа к Интернету.периферийное оборудование подключено к вашему устройству через WLAN, подключенное устройство будет подключено к Интернету через мобильную сеть;  n2. использование индивидуальных горячих точек для обмена, необходимо открыть мобильные сети и будет потреблять ваш поток данных;  n3. использование частных горячих точек для совместного использования потребляет больше электроэнергии;  n4. длительное время без подключения оборудования к персональным горячим точкам, будет автоматически отключено горячие точки"
+    },
+    "1小时": {
+      "ru": "час"
+    },
+    "2.暂停/播放": {
+      "en": "2. Pause/Play"
+    },
+    "2小时": {
+      "en": "2 hours",
+      "ru": "2 часа"
+    },
+    "3.5mm接口": {
+      "en": "3.5mm"
+    },
+    "3.音量调节": {
+      "en": "3. Volume"
+    },
+    "30分钟": {
+      "ru": "30 мин"
+    },
+    "3d上下消异": {
+      "en": "3D Up + Down Compatibility",
+      "ru": "3D верхнее и нижнее устранение расхождений"
+    },
+    "3d功能开启时不支持低延迟模式": {
+      "en": "Low latency mode is not supported when 3D is enabled."
+    },
+    "3d播放": {
+      "en": "3D Player"
+    },
+    "3d模式": {
+      "en": "3D Mode",
+      "ru": "3D - режим"
+    },
+    "3d模式:": {
+      "en": "3D Mode:",
+      "ru": "режим 3D:"
+    },
+    "3d模式已关闭": {
+      "en": "3D mode has been turned off"
+    },
+    "3小时": {
+      "en": "3 hours",
+      "ru": "3 часа"
+    },
+    "4.播放进度调节": {
+      "en": "4. Skip forward/backward"
+    },
+    "5.1环绕声": {
+      "en": "5.1 surround sound"
+    },
+    "7.1环绕声": {
+      "en": "7.1 surround sound"
+    },
+    "\\t调焦校正中,请勿操作机器\\t(%02d)\\t": {
+      "en": "\\t Do not attempt to use the device \\t(%02d)\\t during focus correction."
+    },
+    "adb调试": {
+      "en": "ADB Debugging"
+    },
+    "ai对屏": {
+      "en": "AI screen fit",
+      "ru": "AI-подгонка к экрану"
+    },
+    "ai智能建议": {
+      "en": "AI Intelligent Suggestions"
+    },
+    "ai画面定位": {
+      "en": "AI image positioning",
+      "ru": "AI-позиционирование"
+    },
+    "android操作系统": {
+      "en": "Android OS"
+    },
+    "animator时长缩放": {
+      "en": "Animator duration scale"
+    },
+    "b增益": {
+      "en": "Positive Blue"
+    },
+    "cibn酷喵": {
+      "en": "CIBN KuMiao",
+      "ru": "CIBN KuMiao"
+    },
+    "console调试": {
+      "en": "Console Debugging"
+    },
+    "delete键": {
+      "en": "delete"
+    },
+    "dlp信息": {
+      "en": "DLP Information",
+      "ru": "сведения о DLP"
+    },
+    "dlp版本": {
+      "en": "DLP Version",
+      "ru": "версия DLP"
+    },
+    "edid_自动": {
+      "en": "EDID_auto"
+    },
+    "edid版本": {
+      "en": "EDID version"
+    },
+    "enter键": {
+      "en": "enter",
+      "ru": "Ввод"
+    },
+    "eq均衡器": {
+      "en": "EQ Equalizer"
+    },
+    "flash硬件层在进行更新时会显示为绿色": {
+      "en": "Flash hardware layers green when they update"
+    },
+    "focusmcu版本": {
+      "en": "FOCUS MCU Version"
+    },
+    "gpu渲染模式分析": {
+      "en": "Profile GPU rendering"
+    },
+    "g增益": {
+      "en": "Positive Green"
+    },
+    "hdcp检查": {
+      "en": "HDCP checking"
+    },
+    "hdmi即插即播": {
+      "en": "HDMI Auto-Switch"
+    },
+    "hdmi接入跳转": {
+      "en": "HDMI Smart Input",
+      "ru": "пропуск HDMI"
+    },
+    "hdmi音频解码": {
+      "en": "HDMI ARC Decoding Method"
+    },
+    "hdr功能只在hdr视频下生效": {
+      "en": "HDR feature only effective under HDR video"
+    },
+    "hd音频": {
+      "en": "HD audio"
+    },
+    "hd音频:%1$s": {
+      "en": "HD audio: %1$s"
+    },
+    "hilink连接": {
+      "en": "HiLink Connection"
+    },
+    "ims注册状态": {
+      "en": "IMS registration state"
+    },
+    "ip地址": {
+      "en": "IP Address",
+      "ru": "IP - адрес"
+    },
+    "ip配置失败": {
+      "en": "IP Configuration Failure"
+    },
+    "jmgo官网": {
+      "en": "JMGO Official Website"
+    },
+    "log反馈": {
+      "en": "Log"
+    },
+    "log控制": {
+      "en": "log Control"
+    },
+    "mac地址": {
+      "en": "MAC Address",
+      "ru": "MAC - адрес"
+    },
+    "mac已随机化": {
+      "en": "MAC is randomized"
+    },
+    "mcu版本": {
+      "en": "MCU Version",
+      "ru": "версия MCU"
+    },
+    "oem解锁": {
+      "en": "OEM unlocking"
+    },
+    "pin码或配对密钥不正确,无法与%1$s配对。": {
+      "en": "The PIN code or pairing key is incorrect. Unable to pair with %1$s. ",
+      "ru": "код PIN или пара ключей неверны и не могут быть спарены с% 1 $s...."
+    },
+    "pin码由字母或符号组成": {
+      "en": "The PIN code consists of letters or symbols",
+      "ru": "код пин состоит из букв или символов"
+    },
+    "r增益": {
+      "en": "Positive Red"
+    },
+    "s/pdif音频解码": {
+      "en": "SPDIF Decoding Method"
+    },
+    "sim卡存取权限": {
+      "en": "SIM Card Access Permissions",
+      "ru": "Права доступа к SIM - картам"
+    },
+    "ui版本": {
+      "en": "UI Version",
+      "ru": "версия UI"
+    },
+    "usb网络共享": {
+      "en": "USB tethering"
+    },
+    "usb调试": {
+      "en": "USB debugging"
+    },
+    "usb调试仅用于开发目的。该功能可用于在您的计算机和设备之间复制数据、在您的设备上安装应用(事先不发通知)以及读取日志数据。": {
+      "en": "USB debugging is intended for development purposes only. Use it to copy data between your computer and your device, install apps on your device without notification, and read log data."
+    },
+    "vr模式": {
+      "en": "VR mode"
+    },
+    "webview实现": {
+      "en": "WebView implementation"
+    },
+    "wfifmac地址": {
+      "en": "Wi-Fi MAC Address",
+      "ru": "адрес WFF MAC"
+    },
+    "wifimac地址": {
+      "en": "Wi-Fi MAC Address",
+      "ru": "адрес WIFI MAC"
+    },
+    "wlan信号强度为一格。": {
+      "en": "Wifi one bar."
+    },
+    "wlan信号强度为三格。": {
+      "en": "Wifi three bars."
+    },
+    "wlan信号强度为两格。": {
+      "en": "Wifi two bars."
+    },
+    "wlan信号满格。": {
+      "en": "Wifi signal full."
+    },
+    "wlan已关闭。": {
+      "en": "Wifi off."
+    },
+    "wlan开关": {
+      "en": "WLAN"
+    },
+    "wlan正在重置,请稍等": {
+      "en": "Please wait while the WLAN is reset."
+    },
+    "wlan连接失败": {
+      "en": "WiFi Connection Failure"
+    },
+    "wlan连接已断开。": {
+      "en": "Wifi disconnected."
+    },
+    "“%s”的设置": {
+      "en": "Settings for %s"
+    },
+    "“游戏”模式下3d功能不可用,已自动切换为“%1$s”模式": {
+      "en": "3D function is not available in “Game“ mode automatically switched to “%1$s”mode"
+    },
+    "【校准步骤】1、点击“确认”按钮进入对焦校准状态。2、点按遥控器侧方“加号”调焦按键,观察画面清晰度。待画面清晰时,点击“保存”,完成对焦校准。若已超过最佳清晰度,可点击“重置”重新开始校准。": {
+      "en": "[Calibration Steps] \n1. Click Confirm to start focus calibration. \n2. Press the Plus button on the side of the remote control and check the clarity of the display. Once the display is clear, click Save to complete the calibration process. If the optimal clarity has been exceeded, click Reset to restart the calibration."
+    },
+    "一键加速": {
+      "en": "One-click Acceleration"
+    },
+    "一键清理": {
+      "en": "Quick Clear",
+      "ru": "шпоночная очистка"
+    },
+    "一键除尘": {
+      "en": "One-Click Dust Removal"
+    },
+    "上一首": {
+      "en": "Previous"
+    },
+    "上下": {
+      "en": "Top-and-Bottom",
+      "ru": "вверх и вниз"
+    },
+    "上下转2d": {
+      "en": "T/B to 2D",
+      "ru": "поворот вверх и вниз 2D"
+    },
+    "上午": {
+      "en": "AM"
+    },
+    "下一步": {
+      "ru": "Следующие шаги"
+    },
+    "下一首": {
+      "en": "Next"
+    },
+    "下午": {
+      "en": "PM"
+    },
+    "下载": {
+      "en": "Download"
+    },
+    "下载内容": {
+      "en": "Downloads"
+    },
+    "下载失败": {
+      "en": "Download failed"
+    },
+    "下载完毕": {
+      "en": "Download completed"
+    },
+    "下载已暂停": {
+      "en": "Downloads paused"
+    },
+    "不保留活动": {
+      "en": "Don’t keep activities"
+    },
+    "不允许": {
+      "en": "Not allowed"
+    },
+    "不在允许的范围内:%1$s": {
+      "en": "Out of range: %1$s",
+      "ru": "Вне диапазона: %1$s"
+    },
+    "不在范围内": {
+      "en": "Not in range",
+      "ru": "не в пределах"
+    },
+    "不开启": {
+      "en": "Disabled",
+      "ru": "не открываться"
+    },
+    "不按流量计费": {
+      "en": "Unmetered"
+    },
+    "不支持%1$s": {
+      "en": "%1$s is not supported"
+    },
+    "不支持同时连接手机和蓝牙耳机": {
+      "en": "Simultaneous connection of mobile phone and Bluetooth headset is not supported"
+    },
+    "不支持画面校正,画面校正效果将复原至初始状态,以实现超低延迟。": {
+      "en": "Does not support picture correction; picture correction effects will be restored to initial state for ultra-low latency."
+    },
+    "不重复播放": {
+      "en": "Current mode: Repeat none. Toggle repeat mode."
+    },
+    "不锁定屏幕": {
+      "en": "Stay awake"
+    },
+    "与%s分享": {
+      "en": "Share with %s",
+      "ru": "Поделиться с помощью %s"
+    },
+    "与其他设备共享该设备的互联网连接": {
+      "en": "Share this device's Internet connection with other devices",
+      "ru": "подключение к Интернету для совместного использования с другими устройствами"
+    },
+    "东一区(gmt+01:00)": {
+      "en": "GMT +01:00"
+    },
+    "东七区(gmt+07:00)": {
+      "en": "GMT +07:00"
+    },
+    "东三区(gmt+03:00)": {
+      "en": "GMT +03:00"
+    },
+    "东九区(gmt+09:00)": {
+      "en": "GMT +09:00"
+    },
+    "东二区(gmt+02:00)": {
+      "en": "GMT +02:00"
+    },
+    "东五区(gmt+05:00)": {
+      "en": "GMT +05:00"
+    },
+    "东八区": {
+      "en": "GMT +08:00"
+    },
+    "东八区(gmt+08:00)": {
+      "en": "GMT +08:00"
+    },
+    "东六区(gmt+06:00)": {
+      "en": "GMT +06:00"
+    },
+    "东十一区(gmt+11:00)": {
+      "en": "GMT +11:00"
+    },
+    "东十二区(gmt+12:00)": {
+      "en": "GMT +12:00"
+    },
+    "东十区(gmt+10:00)": {
+      "en": "GMT +10:00"
+    },
+    "东四区(gmt+04:00)": {
+      "en": "GMT +04:00"
+    },
+    "个人": {
+      "en": "Personal"
+    },
+    "个人热点共享": {
+      "en": "Personal Hotspot",
+      "ru": "индивидуальный обмен горячими точками"
+    },
+    "个性化": {
+      "en": "Customize",
+      "ru": "индивидуализация"
+    },
+    "中": {
+      "en": "Medium",
+      "ru": "стандарт"
+    },
+    "中灵敏度": {
+      "en": "Medium"
+    },
+    "中速": {
+      "en": "Mid"
+    },
+    "中音": {
+      "en": "Mid"
+    },
+    "为了更好的游戏模式效果,建议关闭掉梯形校正、画面平移、数字缩放等功能。": {
+      "en": "When Game Mode is on, 3D Mode and Motion Compensation will be off"
+    },
+    "为了达到更好的运动补偿效果,建议关闭梯形校正、画面平移等功能": {
+      "en": "For better motion compensation, it is recommended to turn off trapezoidal correction, picture panning, and other features"
+    },
+    "为后台应用显示“应用无响应”对话框": {
+      "en": "Display App Not Responding dialog for background apps"
+    },
+    "为您提供更好投影画面": {
+      "en": "Provide you with better-projected pictures"
+    },
+    "为提供最好的低延迟体验,画面降噪及运动补偿等画面智能调节暂时关闭,画面表现仅与内容源的画面质量相关。": {
+      "en": "To provide best low delay experience, the adjustment of the picture such as noise reduction and MEMC are turned off"
+    },
+    "为确保校准过程达到最佳效果,需使画面恢复校正前初始状态": {
+      "en": "To ensure the best results during calibration, the screen should be restored to its state before calibration"
+    },
+    "为确保画面质量,亮度降低时,对比度将适当提高": {
+      "en": "To ensure picture quality, contrast will be appropriately increased when brightness is reduced"
+    },
+    "主机名称": {
+      "en": "Device Name"
+    },
+    "主视眼切换": {
+      "en": "Side-by-Side Format",
+      "ru": "боковой глаз"
+    },
+    "主页": {
+      "en": "Home",
+      "ru": "Главная"
+    },
+    "主题": {
+      "en": "Theme",
+      "ru": "тема"
+    },
+    "也可以选择手动调整画面边缘。": {
+      "en": "Or you can choose to manually adjust the screen edges."
+    },
+    "云视听极光": {
+      "en": "Tencent Video",
+      "ru": "Tencent Video"
+    },
+    "互联网连接": {
+      "en": "Internet Connection",
+      "ru": "Интернет - связь"
+    },
+    "产品建议": {
+      "en": "Product feedback",
+      "ru": "Отзывы и предложения"
+    },
+    "亮度": {
+      "en": "Lightness"
+    },
+    "亮度自适应": {
+      "en": "Auto Lightness"
+    },
+    "仅限优先事项": {
+      "en": "Priority only"
+    },
+    "从不": {
+      "en": "Never"
+    },
+    "休眠模式": {
+      "en": "Sleep Mode"
+    },
+    "会影响合成语音的音调": {
+      "en": "Affects the tone of the synthesized speech"
+    },
+    "估计大约还能用到%1$s": {
+      "en": "Should last until about %1$s"
+    },
+    "位移缩放": {
+      "en": "Shift and zoom",
+      "ru": "Сдвиг и масштаб"
+    },
+    "位移自动对焦": {
+      "en": "Auto Focus"
+    },
+    "位移触发": {
+      "en": "Triggled by Displacement"
+    },
+    "低": {
+      "en": "Low",
+      "ru": "чёткость"
+    },
+    "低延迟模式": {
+      "en": "Low Latency Mode"
+    },
+    "低灵敏度": {
+      "en": "Low"
+    },
+    "低蓝光护眼已关闭,可在设置中重新开启": {
+      "en": "Low blue light mode has been turned off. It can be turned on again from Settings."
+    },
+    "低速": {
+      "en": "Low"
+    },
+    "低音": {
+      "en": "Bass"
+    },
+    "体育": {
+      "en": "Sports"
+    },
+    "你可以使用坚果控app,通过智能算法帮你轻松对齐画面与幕布。": {
+      "en": "You can use the Nuts Control APP, which uses smart algorithms to help you easily align the screen with the screen fabric."
+    },
+    "使用3d功能需要关闭梯形校正效果,确定还原画面吗?": {
+      "en": "To use the 3D function, you need to turn off the keystone correction. Are you sure?"
+    },
+    "使用3d功能需要关闭画面调整效果(如梯形校正),确定还原画面吗?": {
+      "en": "Using the 3D feature requires turning off picture adjustment effects (such as trapezoidal correction). Confirm restore picture?"
+    },
+    "使用:%1$s": {
+      "en": "Use: %1$s",
+      "ru": "Используйте: %1$s"
+    },
+    "使用gpu进行绘图时闪烁显示窗口中的视图": {
+      "en": "Flash views inside windows when drawn with the GPU"
+    },
+    "使用srgb": {
+      "en": "Use sRGB"
+    },
+    "使用个人热点共享会将您的投影设备变为wifi热点。": {
+      "en": "Enable personal hotspot sharing to turn your projector into a Wi-Fi hotspot.",
+      "ru": "использование персональных горячих точек позволит преобразовать проекционное оборудование в горячую точку wifi."
+    },
+    "使用中": {
+      "en": "Active"
+    },
+    "使用中,电池电量:%1$s": {
+      "en": "Active, %1$s battery"
+    },
+    "使用后画面自动与幕布进行匹配": {
+      "en": "When enabled, the display will automatically match with the project screen."
+    },
+    "使用后画面自动避开墙面障碍物": {
+      "en": "When enabled, the display will automatically avoid wall obstacles."
+    },
+    "使用此功能需要关闭3d功能,确定关闭吗?": {
+      "en": "To use this function, you need to turn off the 3D function. Are you sure to turn it off?"
+    },
+    "使用移动热点会将您的投影设备变为wifi热点,途中会增加流量使用": {
+      "en": "Enable mobile hotspot to turn your projector into a Wi-Fi hotspot. This will increase your data usage.",
+      "ru": "использование движущихся горячих точек преобразует проекционное оборудование в горячую точку wifi, по дороге увеличит расход."
+    },
+    "使用网络共享硬件加速功能(如果可用)": {
+      "en": "Use tethering hardware acceleration if available"
+    },
+    "便携式热点": {
+      "en": "Portable hotspot"
+    },
+    "保存": {
+      "en": "Save"
+    },
+    "保存当前画面设置": {
+      "en": "Save the current picture setting"
+    },
+    "信号源": {
+      "en": "Input source",
+      "ru": "Источник сигнала"
+    },
+    "信号源为hdmi时支持使用": {
+      "en": "Supported when the signal source is HDMI."
+    },
+    "信号源高级设置": {
+      "en": "Signal Advanced Setting"
+    },
+    "修改成功": {
+      "en": "Modification Successful",
+      "ru": "изменение завершено"
+    },
+    "偏亮": {
+      "en": "High"
+    },
+    "偏暗": {
+      "en": "Low"
+    },
+    "停止": {
+      "en": "Stop"
+    },
+    "停用hw叠加层": {
+      "en": "Disable HW overlays"
+    },
+    "停用字幕": {
+      "en": "Disable subtitles"
+    },
+    "停用绝对音量功能": {
+      "en": "Disable absolute volume"
+    },
+    "停用蓝牙绝对音量功能,即可避免在连接到远程设备时出现音量问题(例如音量高得让人无法接受或无法控制音量等)。": {
+      "en": "Disables the Bluetooth absolute volume feature in case of volume issues with remote devices such as unacceptably loud volume or lack of control."
+    },
+    "允许": {
+      "en": "Allowed"
+    },
+    "允许为调试应用加载gpu调试层": {
+      "en": "Allow loading GPU debug layers for debug apps"
+    },
+    "允许将任何应用写入外部存储设备(无论清单值是什么)": {
+      "en": "Makes any app eligible to be written to external storage, regardless of manifest values"
+    },
+    "允许开发设置?": {
+      "en": "Allow development settings?"
+    },
+    "允许模拟位置": {
+      "en": "Allow mock locations"
+    },
+    "允许解锁引导加载程序": {
+      "en": "Allow the bootloader to be unlocked"
+    },
+    "充电时屏幕不会休眠": {
+      "en": "Screen will never sleep while charging"
+    },
+    "先关闭热点,再修改名称": {
+      "en": "You must turn off hotspot to change the name."
+    },
+    "先关闭热点,再修改密码": {
+      "en": "You must turn off hotspot to change the password.",
+      "ru": "Сначала выключите горячие точки, потом измените пароль!"
+    },
+    "光学无损": {
+      "en": "Lossless optical",
+      "ru": "Без оптических потерь"
+    },
+    "光源亮度": {
+      "en": "Light source brightness",
+      "ru": "Яркость лазера"
+    },
+    "光源亮度:": {
+      "en": "Brightness:",
+      "ru": "яркость источника света:"
+    },
+    "光源亮度降至最低,且不支持反向充电,以延长续航时间": {
+      "en": "Light source brightness reduced to the lowest and reverse charging is not supported to extend battery life."
+    },
+    "光源直视保护": {
+      "en": "Eye Protection",
+      "ru": "защита источника света"
+    },
+    "全时陪伴": {
+      "en": "Full-time Companion"
+    },
+    "全色盲": {
+      "en": "Monochromacy"
+    },
+    "全范围": {
+      "en": "Full range"
+    },
+    "全速": {
+      "en": "Full Speed",
+      "ru": "полный ход"
+    },
+    "全部关闭": {
+      "en": "Close All",
+      "ru": "закрыть все"
+    },
+    "全部打开": {
+      "en": "Open All",
+      "ru": "открыть все"
+    },
+    "全部重复播放": {
+      "en": "Current mode: Repeat all. Toggle repeat mode."
+    },
+    "全部重置": {
+      "en": "Reset All",
+      "ru": "полностью сбросить"
+    },
+    "共享互联网连接": {
+      "en": "Share Internet Connection",
+      "ru": "совместное подключение к Интернету"
+    },
+    "共享联系人": {
+      "en": "Share Contacts",
+      "ru": "обмен контактами"
+    },
+    "关于本机": {
+      "en": "About",
+      "ru": "Об устройстве"
+    },
+    "关机设置": {
+      "en": "Power Off"
+    },
+    "关闭usb音频转接": {
+      "en": "Disable USB audio routing"
+    },
+    "关闭光源": {
+      "en": "Projection Picture Close"
+    },
+    "关闭移动网络": {
+      "en": "Disable Mobile Network",
+      "ru": "закрыть мобильные сети"
+    },
+    "关闭自动转接至usb音频外围设备的功能": {
+      "en": "Disable automatic routing to USB audio peripherals"
+    },
+    "其他设置": {
+      "en": "Other"
+    },
+    "兼容模式": {
+      "en": "Compatibility Mode"
+    },
+    "内存信息": {
+      "en": "Memory Information",
+      "ru": "Информация о памяти"
+    },
+    "内置扬声器": {
+      "en": "Built in Speaker"
+    },
+    "冷": {
+      "en": "Cold",
+      "ru": "холодный"
+    },
+    "减少时间。": {
+      "en": "Less time."
+    },
+    "出错": {
+      "en": "Error",
+      "ru": "ошибка"
+    },
+    "分享对象": {
+      "en": "Share with",
+      "ru": "Поделиться с помощью"
+    },
+    "切换": {
+      "en": "Switch",
+      "ru": "переключение"
+    },
+    "切换信号源": {
+      "en": "Selection"
+    },
+    "切换到文字输入模式来输入时间。": {
+      "en": "Switch to text input mode for the time input.",
+      "ru": "Чтобы ввести время, перейдите в режим ввода текста."
+    },
+    "切换到文本字段输入模式": {
+      "en": "Switch to text input mode",
+      "ru": "Перейти в режим ввода текста"
+    },
+    "切换到日历输入模式": {
+      "en": "Switch to calendar input mode",
+      "ru": "Перейти в режим выбора дней"
+    },
+    "切换到时钟模式来输入时间。": {
+      "en": "Switch to clock mode for the time input.",
+      "ru": "Чтобы ввести время, перейдите в режим часов."
+    },
+    "切换卡1成功": {
+      "en": "Switched to card 1.",
+      "ru": "карта% 1 успешно выбрана!"
+    },
+    "切换卡2成功": {
+      "en": "Switched to card 2.",
+      "ru": "карта% 2 успешно выбрана!"
+    },
+    "刚刚": {
+      "en": "Just now"
+    },
+    "刷新": {
+      "en": "Refresh",
+      "ru": "Обновить"
+    },
+    "刷新率自适应": {
+      "en": "Auto High Refresh Rate"
+    },
+    "剩余电池续航时间不到%1$s": {
+      "en": "Less than %1$s remaining"
+    },
+    "办公": {
+      "en": "Office",
+      "ru": "служебный"
+    },
+    "办公模式下图像为原始状态,连接电脑使用时细节表现更为清晰": {
+      "en": "The image is in the original state in office mode to provide enough contrast for wording when connected to a computer."
+    },
+    "加密": {
+      "en": "Encryption",
+      "ru": "шифрование"
+    },
+    "加速成功!": {
+      "en": "Accelerate Success！"
+    },
+    "动态": {
+      "en": "Dynamic",
+      "ru": "динамика"
+    },
+    "动态对比度": {
+      "en": "Dynamic Contrast",
+      "ru": "динамическая контрастность"
+    },
+    "助听器": {
+      "en": "Hearing Aid"
+    },
+    "十一点白平衡": {
+      "en": "Eleven Point White Balance"
+    },
+    "单击开启自动配网": {
+      "en": "Click to enable automatic network pairing."
+    },
+    "单声道": {
+      "en": "Mono"
+    },
+    "卡1": {
+      "en": "Card 1",
+      "ru": "калория"
+    },
+    "卡2": {
+      "en": "Card 2",
+      "ru": "калория"
+    },
+    "去设置": {
+      "en": "Set now"
+    },
+    "发来配对请求,请确保其显示的配对密钥为:": {
+      "en": "When sending a pairing request, ensure that the pairing key is displayed as:",
+      "ru": "Отправить запрос на пару, убедитесь, что он отображает пару ключей:"
+    },
+    "取消": {
+      "en": "Cancel"
+    },
+    "取消所有画面形状调整,画面恢复初始状态": {
+      "en": "Projection Picture Reset"
+    },
+    "取消配对": {
+      "en": "Unpair",
+      "ru": "отменить спаривание"
+    },
+    "只有在连接到网络的情况下,才支持%1$s": {
+      "en": "%1$s requires network connection"
+    },
+    "只能使用中文、大小写字母、空格、数字、下划线_": {
+      "en": "Only input upper and lower case letters, spaces, numbers and underscores can be used_"
+    },
+    "可为视频提供不同显示效果": {
+      "en": "Provides different video display effects."
+    },
+    "可开启/关闭顶部呼吸灯": {
+      "en": "The top LED can be enabled/disabled."
+    },
+    "可用内存": {
+      "en": "Memory Information",
+      "ru": "Информация о памяти"
+    },
+    "可用存储": {
+      "en": "Storage Information",
+      "ru": "хранимая информация"
+    },
+    "可通过%1$s连接": {
+      "en": "Available via %1$s"
+    },
+    "右侧-电池电量:%1$s": {
+      "en": "Right - %1$s battery"
+    },
+    "吊装模式下不支持磁悬浮升起和坚果慧眼,「磁悬浮升降开关」和「坚果慧眼」已关闭": {
+      "en": "Magnetic Suspension and JMGO Smart Eye are not supported in Mount Mode."
+    },
+    "吊装正投": {
+      "en": "Front Ceiling",
+      "ru": "положительный сбрасывание"
+    },
+    "吊装背投": {
+      "en": "Rear Ceiling",
+      "ru": "подвесной бросок"
+    },
+    "后台进程限制": {
+      "en": "Background process limit"
+    },
+    "启用gpu调试层": {
+      "en": "Enable GPU debug layers"
+    },
+    "启用opengl跟踪": {
+      "en": "Enable OpenGL traces"
+    },
+    "启用wlan详细日志记录功能": {
+      "en": "Enable Wi‑Fi Verbose Logging"
+    },
+    "启用严格模式": {
+      "en": "Strict mode enabled"
+    },
+    "启用可自由调整的窗口": {
+      "en": "Enable freeform windows"
+    },
+    "启用可自由调整的窗口这一实验性功能。": {
+      "en": "Enable support for experimental freeform windows."
+    },
+    "启用字幕": {
+      "en": "Enable subtitles"
+    },
+    "启用开发者选项": {
+      "en": "Enable developer options"
+    },
+    "启用终端应用,以便在本地访问shell": {
+      "en": "Enable terminal app that offers local shell access"
+    },
+    "启用蓝牙hci信息收集日志": {
+      "en": "Enable Bluetooth HCI snoop log"
+    },
+    "启用视图属性检查功能": {
+      "en": "Enable view attribute inspection"
+    },
+    "商务合作": {
+      "en": "Business Inquries"
+    },
+    "图像": {
+      "ru": "Настройки видео"
+    },
+    "图像亮度": {
+      "en": "Brightness",
+      "ru": "яркость"
+    },
+    "图像模式": {
+      "en": "Picture mode",
+      "ru": "Режим изображения"
+    },
+    "图像自定义": {
+      "en": "Image Customization",
+      "ru": "другой режим изображения"
+    },
+    "图像调节": {
+      "en": "Image Adjustment",
+      "ru": "регулирование изображения"
+    },
+    "图像降噪": {
+      "en": "Image Noise Reduction",
+      "ru": "снижение шума изображения"
+    },
+    "图像降噪:": {
+      "en": "Image Noise Reduction:"
+    },
+    "图片颜色模式": {
+      "en": "Picture color mode"
+    },
+    "在hdmi输入、或者使用系统播放器播放支持格式的视频时,此功能可以使用": {
+      "en": "This feature is available when using the HDMI input or playing supported format videos with the system player."
+    },
+    "在opengles2.0应用中启用4xmsaa": {
+      "en": "Enable 4x MSAA in OpenGL ES 2.0 apps"
+    },
+    "在「设置-画面记忆」中可保存常用墙面设置": {
+      "en": "Common wall settings can be saved in Settings -> Picture memory"
+    },
+    "在电源菜单中显示用于提交错误报告的按钮": {
+      "en": "Show a button in the power menu for taking a bug report"
+    },
+    "在线播放器": {
+      "en": "JMGO Online Player"
+    },
+    "在设备上永久存储日志记录器数据": {
+      "en": "Store logger data persistently on device"
+    },
+    "在设置时间内无操作,将自动进入休眠模式": {
+      "en": "If there is no operation within the set time, it will automatically enter sleep mode"
+    },
+    "在设置时间内无操作,将自动进入陪伴模式": {
+      "en": "If there is no operation within the specified timeframe, the device will automatically enter companion mode."
+    },
+    "均匀性补偿": {
+      "en": "Uniformity Compensation"
+    },
+    "均衡": {
+      "en": "Balanced"
+    },
+    "均衡器": {
+      "en": "Equalizer",
+      "ru": "уравнитель"
+    },
+    "坚果主页": {
+      "en": "JMGO Home"
+    },
+    "坚果徕卡联合研发": {
+      "en": "Jmgo co-design with Leica"
+    },
+    "坚果慧眼": {
+      "en": "Smart Eye"
+    },
+    "坚果慧眼总开关": {
+      "en": "Master Switch"
+    },
+    "坚果睛灵护眼": {
+      "en": "Eye Protection Mode"
+    },
+    "坚果蓝牙遥控器": {
+      "en": "JMGO Bluetooth Remote Control",
+      "ru": "телеуправляемый ореховый блюзовый аппарат"
+    },
+    "坚果设置": {
+      "en": "JMGO settings",
+      "ru": "Настройки JMGO"
+    },
+    "坚果输入法": {
+      "en": "JMGO Keyboard",
+      "ru": "метод ввода орехов"
+    },
+    "垂直校正": {
+      "en": "Vertical Correction",
+      "ru": "вертикальная коррекция"
+    },
+    "型号": {
+      "en": "Model"
+    },
+    "城市设置": {
+      "en": "City Setting"
+    },
+    "增加时间。": {
+      "en": "More time."
+    },
+    "增强": {
+      "en": "High Speed",
+      "ru": "версия HDMI 2.0"
+    },
+    "壁纸": {
+      "en": "Wallpaper"
+    },
+    "声音": {
+      "ru": "звук"
+    },
+    "声音模式:": {
+      "en": "Audio Mode:"
+    },
+    "外围输入设备": {
+      "en": "Input Peripheral"
+    },
+    "外接功放时请选择raw输出": {
+      "en": "Please select RAW output when connected to an external power amplifier.",
+      "ru": "Выберите устройство проекционной проекции, которое будет работать с внешней камерой как устройство вывода звука."
+    },
+    "夜览": {
+      "en": "Night View"
+    },
+    "大": {
+      "en": "Large"
+    },
+    "大约还可使用%1$s": {
+      "en": "About %1$s left"
+    },
+    "大约还可使用%1$s(%2$s)": {
+      "en": "About %1$s left (%2$s)"
+    },
+    "好像出了点小意外,可重新加载试下异常代码:%s": {
+      "en": "Something is wrong, try reloading Error Code：%s"
+    },
+    "如果投影画面边缘有弯曲,可针对画面边缘进行手动调整。": {
+      "en": "If the edges of the projection screen are curved, you can manually adjust the edges of the picture."
+    },
+    "如欲移动画面,请先缩小画面": {
+      "en": "To move the picture, please reduce its size first"
+    },
+    "如需要连接wifi,请先断开有线网络": {
+      "en": "If you need to connect to Wi-Fi, you must disconnect from Ethernet connection first.",
+      "ru": "если необходимо подключиться к WIFI, сначала отключите проводную сеть"
+    },
+    "始终使用gpu进行屏幕合成": {
+      "en": "Always use GPU for screen compositing"
+    },
+    "始终开启移动数据网络": {
+      "en": "Mobile data always active"
+    },
+    "始终开启移动数据网络,即使wlan网络已开启(便于快速切换网络)。": {
+      "en": "Always keep mobile data active, even when Wi‑Fi is active (for fast network switching)."
+    },
+    "媒体": {
+      "en": "Media"
+    },
+    "媒体音频": {
+      "en": "Media Audio",
+      "ru": "Медиа аудио"
+    },
+    "子网掩码": {
+      "en": "Subnet Mask",
+      "ru": "Маска подсети"
+    },
+    "字幕": {
+      "en": "CC"
+    },
+    "存储信息": {
+      "en": "Storage Information",
+      "ru": "хранимая информация"
+    },
+    "学习如何使用隔空手势。": {
+      "en": "Learn how to use gestures."
+    },
+    "安全网络": {
+      "en": "Secure network"
+    },
+    "安装未知应用": {
+      "en": "Install unknown apps"
+    },
+    "安装语音合成所需的数据包": {
+      "en": "Install the voice data required for speech synthesis"
+    },
+    "安装语音数据包": {
+      "en": "Install voice data"
+    },
+    "完全支持%1$s": {
+      "en": "%1$s is fully supported"
+    },
+    "定时关机": {
+      "en": "Timed Shutdown",
+      "ru": "временное выключение"
+    },
+    "实时梯形校正": {
+      "en": "Triggled by Immediacy"
+    },
+    "实时画面校正": {
+      "en": "Ptz Calibration"
+    },
+    "客厅": {
+      "en": "Living Room"
+    },
+    "宽高比": {
+      "en": "Aspect Ratio",
+      "ru": "отношение ширины к высоте"
+    },
+    "密码不能为空或小于八位": {
+      "en": "The password cannot be blank or less than eight digits.",
+      "ru": "Пароль не может быть пустым или меньше восьми битов"
+    },
+    "密码至少应包含8个字符": {
+      "en": "The password should contain at least 8 English characters or numbers.",
+      "ru": "пароль должен содержать не менее 8 символов и использовать цифры или английский"
+    },
+    "密码错误": {
+      "en": "Incorrect Password",
+      "ru": "ошибка пароля"
+    },
+    "对屏功能开启后,请勿移动机器": {
+      "en": "Do not move the machine when auto screen alignment is turned on"
+    },
+    "对比度": {
+      "en": "Contrast",
+      "ru": "контрастность"
+    },
+    "对比度:": {
+      "en": "Contrast:",
+      "ru": "Контрастность:"
+    },
+    "对焦": {
+      "en": "Focus"
+    },
+    "对焦方式": {
+      "en": "Focus Adjustment Style"
+    },
+    "对焦校准": {
+      "en": "Focus Calibration"
+    },
+    "对焦校准说明": {
+      "en": "Focus Calibration Instructions"
+    },
+    "对焦算法校准": {
+      "en": "Focus Adjustment Calibration"
+    },
+    "对焦设置": {
+      "en": "Focus Settings"
+    },
+    "对焦辅助": {
+      "en": "Focus Assistance",
+      "ru": "вспомогательный фокус"
+    },
+    "对话增强": {
+      "en": "Dialogue Enhancer"
+    },
+    "对话框图标": {
+      "en": "Dialog Icon",
+      "ru": "Значок диалогового окна"
+    },
+    "对齐画面与幕布": {
+      "en": "Align the screen with the screen fabric"
+    },
+    "将取消所有画面形状调整,画面恢复初始状态": {
+      "en": "Projection Picture Reset"
+    },
+    "将所有activity设为可配合多窗口环境调整大小(忽略清单值)。": {
+      "en": "Make all activities resizable for multi-window, regardless of manifest values."
+    },
+    "将数据分区转换为文件加密。!!警告!!此操作将会清除您所有的数据。此功能为alpha版功能,可能无法正常运行。要继续操作,请按“清除并转换...”。": {
+      "en": "Convert data partition to file based encryption.\n !!Warning!! This will erase all your data.\n This feature is alpha, and may not work correctly.\n Press 'Wipe and convert…' to continue."
+    },
+    "将文字的读出音调重置为默认值。": {
+      "en": "Reset the pitch at which the text is spoken to default."
+    },
+    "将食指靠近嘴唇,做出“嘘”的动作,并保持2秒,即可使投影静音。": {
+      "en": "Mute the projection by holding your index finger close to your lips in a shhh motion for 2 seconds."
+    },
+    "将食指靠近嘴唇做出“嘘”的动作,并保持2秒,即可使投影静音或解除静音。": {
+      "en": "Mute or unmute the projection by holding your index finger close to your lips in a “shhh” motion for 2 seconds."
+    },
+    "小": {
+      "en": "Small"
+    },
+    "尚未设置模拟位置信息应用": {
+      "en": "No mock location app set"
+    },
+    "屏幕保护": {
+      "en": "Screensaver",
+      "ru": "хранитель экрана"
+    },
+    "屏幕叠加层显示当前触摸数据": {
+      "en": "Screen overlay showing current touch data"
+    },
+    "展开到一半高度": {
+      "en": "Expand halfway",
+      "ru": "Развернуть наполовину"
+    },
+    "工作": {
+      "en": "Work"
+    },
+    "工程师完善功能中,敬请期待": {
+      "en": "Our engineers are working hard to improve device functionality. Please stay tuned!",
+      "ru": "инженер совершенствует свои функции, будьте добры ожидать"
+    },
+    "左侧-电池电量:%1$s": {
+      "en": "Left - %1$s battery"
+    },
+    "左右": {
+      "en": "Side-by-Side",
+      "ru": "около"
+    },
+    "左右转2d": {
+      "en": "S/S to 2D",
+      "ru": "поворот направо и налево"
+    },
+    "已保存": {
+      "en": "Saved",
+      "ru": "сохранено"
+    },
+    "已停用": {
+      "en": "Disabled"
+    },
+    "已关闭": {
+      "en": "Disabled",
+      "ru": "уже закрыто"
+    },
+    "已关闭省电模式": {
+      "en": "Power-saving mode is turned off."
+    },
+    "已删除的应用": {
+      "en": "Removed apps"
+    },
+    "已删除的应用和用户": {
+      "en": "Removed apps and users"
+    },
+    "已启用。点按即可切换。": {
+      "en": "Active. Tap to toggle."
+    },
+    "已应用此模式": {
+      "en": "This mode applied"
+    },
+    "已开启省电模式": {
+      "en": "Power-saving mode is turned on."
+    },
+    "已恢复默认色彩": {
+      "en": "Default colors restored"
+    },
+    "已插入电源,但是现在无法充电": {
+      "en": "Plugged in, can't charge right now"
+    },
+    "已断开": {
+      "en": "Disconnected",
+      "ru": "отключение сети"
+    },
+    "已断开连接": {
+      "en": "Disconnected",
+      "ru": "Отключено"
+    },
+    "已注册": {
+      "en": "Registered"
+    },
+    "已自动连接(通过网络评分服务提供方)": {
+      "en": "Automatically connected via network rating provider"
+    },
+    "已被“%1$s”覆盖": {
+      "en": "Overridden by %1$s"
+    },
+    "已被管理员停用": {
+      "en": "Disabled by admin"
+    },
+    "已被管理员启用": {
+      "en": "Enabled by admin"
+    },
+    "已设置了新的备份密码": {
+      "en": "New backup password set"
+    },
+    "已设置部分默认选项": {
+      "en": "Some defaults set"
+    },
+    "已连接": {
+      "en": "Connected",
+      "ru": "Подключено"
+    },
+    "已连接(无媒体)": {
+      "en": "Connected (No Media)",
+      "ru": "подключено (без Медиа)"
+    },
+    "已连接(无媒体信号),电量为%1$s%2$s": {
+      "en": "Connected (no media), battery %1$s%2$s"
+    },
+    "已连接(无手机)": {
+      "en": "Connected (No Phone)",
+      "ru": "подключено (без мобильного телефона)."
+    },
+    "已连接(无手机信号),电量为%1$s%2$s": {
+      "en": "Connected (no phone), battery %1$s%2$s"
+    },
+    "已连接(无手机或媒体信号),电量为%1$s%2$s": {
+      "en": "Connected (no phone or media), battery %1$s%2$s"
+    },
+    "已连接(无消息权限)": {
+      "en": "Connected (No Message Permissions)",
+      "ru": "подключено (нет прав на сообщение)"
+    },
+    "已连接(没有手机或媒体信号)": {
+      "en": "Connected (No Phone/Media Signal)",
+      "ru": "подключено (без мобильного телефона или медиасигнала)."
+    },
+    "已连接,但无法访问互联网": {
+      "en": "Connected, no internet"
+    },
+    "已连接,电量为%1$s%2$s": {
+      "en": "Connected, battery %1$s%2$s"
+    },
+    "已连接到sap": {
+      "en": "Connected to SAP",
+      "ru": "подключен к САП"
+    },
+    "已连接到助听器": {
+      "en": "Connected to Hearing Aid"
+    },
+    "已连接到地图": {
+      "en": "Connected to map",
+      "ru": "подключено к карте"
+    },
+    "已连接到媒体音频": {
+      "en": "Connected to media audio",
+      "ru": "подключен к аудио медиа"
+    },
+    "已连接到手机音频": {
+      "en": "Connected to phone audio",
+      "ru": "* подключен к звуку мобильного телефона *"
+    },
+    "已连接到文件传输服务器": {
+      "en": "Connected to the file transfer server",
+      "ru": "подключен к серверу передачи файлов"
+    },
+    "已连接到输入设备": {
+      "en": "Connected to input device",
+      "ru": "подключено к устройству ввода"
+    },
+    "已连接数:": {
+      "en": "Connections:",
+      "ru": "Количество соединений:"
+    },
+    "已退出低延迟模式": {
+      "en": "Low latency mode exited"
+    },
+    "已通过%1$s自动连接": {
+      "en": "Automatically connected via %1$s"
+    },
+    "已通过%1$s连接": {
+      "en": "Connected via %1$s"
+    },
+    "已配对的设备": {
+      "ru": "спаренный устройство"
+    },
+    "帮助和反馈": {
+      "en": "Help & feedback"
+    },
+    "常用": {
+      "en": "Common Settings"
+    },
+    "常规": {
+      "en": "General"
+    },
+    "幕布安装辅助": {
+      "en": "Projector Screen Assistance",
+      "ru": "подсобный монтаж"
+    },
+    "应用": {
+      "en": "Apps"
+    },
+    "应用在主线程上执行长时间操作时闪烁屏幕": {
+      "en": "Flash screen when apps do long operations on main thread"
+    },
+    "应用待机状态:%s": {
+      "en": "App standby state: %s"
+    },
+    "开发者选项": {
+      "en": "Developer options"
+    },
+    "开启“勿扰”模式": {
+      "en": "Turn on Do Not Disturb"
+    },
+    "开启可使用智能语音服务": {
+      "en": "Enable an available smart speech service."
+    },
+    "开启后,产生的流量将由运营商收取。": {
+      "en": "After enabled, generated traffic will be collected by the network operator.",
+      "ru": "после открытия производства расход будет взиматься оператором."
+    },
+    "开启后,将根据hdmi输入源的刷新率自动调整投影仪的刷新率": {
+      "en": "Enable this feature to adjust image quality and switch to a 120Hz/240Hz refresh rate when the HDMI input signal is 120Hz/240Hz"
+    },
+    "开启后,投影仪也可以通过hdmi反向控制hdmi连接的设备": {
+      "en": "When enabled, audio is output through HDMI to an external device."
+    },
+    "开启后,投影至天花板,自动应用该模式。": {
+      "en": "When enabled, pictures are projected to the ceiling and this mode is applied automatically."
+    },
+    "开启后,有遥控器按键提示音": {
+      "en": "When enabled, an audio tone will accompany the press of each remote control button.",
+      "ru": "после открытия щелчок кнопкой мыши на пульте управления."
+    },
+    "开启无线网络后自动获取无线网络列表": {
+      "en": "The wireless network list is automatically acquired after turning on the wireless network.",
+      "ru": "автоматически получить список беспроводных сетей после открытия беспроводной сети"
+    },
+    "开启时使用远场语音,关闭时使用近场语音": {
+      "en": "Use far-field speech when enabled and near-field speech when disabled."
+    },
+    "开启热点将您的投影设备变为wifi热点": {
+      "en": "Plug in a network cable and enable hotspot to turn your projector into a Wi-Fi hotspot.",
+      "ru": "использование движущихся горячих точек превращает устройство проекции в горячую точку wifi"
+    },
+    "开启蓝牙获取附近蓝牙设备": {
+      "en": "Enable Bluetooth to discover new Bluetooth devices."
+    },
+    "开始日期": {
+      "en": "Start date",
+      "ru": "Дата начала"
+    },
+    "开始日期-结束日期": {
+      "en": "Start date – End date",
+      "ru": "Дата начала – дата окончания"
+    },
+    "开始日期–%1$s": {
+      "en": "Start date – %1$s",
+      "ru": "Дата начала – %1$s"
+    },
+    "开始校正": {
+      "en": "Start Calibration"
+    },
+    "开放": {
+      "en": "Enable"
+    },
+    "开放检测": {
+      "en": "Enable Discovery",
+      "ru": "открытый контроль"
+    },
+    "开放网络": {
+      "en": "Open network"
+    },
+    "开机启动": {
+      "en": "Startup",
+      "ru": "запуск"
+    },
+    "开机启动源": {
+      "en": "Startup Source",
+      "ru": "пусковой источник"
+    },
+    "开机触发": {
+      "en": "Auto run when turned on"
+    },
+    "开机音乐": {
+      "en": "Boot Audio"
+    },
+    "强制使用gpu进行2d绘图": {
+      "en": "Force use of GPU for 2d drawing"
+    },
+    "强制使用从右到左的布局方向": {
+      "en": "Force RTL layout direction"
+    },
+    "强制允许将应用写入外部存储设备": {
+      "en": "Force allow apps on external"
+    },
+    "强制启用4xmsaa": {
+      "en": "Force 4x MSAA"
+    },
+    "强制将所有语言区域的屏幕布局方向改为从右到左": {
+      "en": "Force screen layout direction to RTL for all locales"
+    },
+    "强制将活动设为可调整大小": {
+      "en": "Force activities to be resizable"
+    },
+    "强制进行gpu渲染": {
+      "en": "Force GPU rendering"
+    },
+    "当前为性能模式,建议在强光环境下使用": {
+      "en": "Recommended for use in strong light environments."
+    },
+    "当前画面设置已保存": {
+      "en": "Current picture setting saved"
+    },
+    "当前画面设置已保存,可进入「设置-画面记忆」调整": {
+      "en": "Current picture setting saved. You can adjust it in Settings -> Picture memory."
+    },
+    "当前画面设置已更新至此模式": {
+      "en": "Current picture setting updated to this mode"
+    },
+    "当前界面不可以切换3d": {
+      "en": "The current interface cannot switch 3D"
+    },
+    "当前的选择是:%1$s": {
+      "en": "Current selection: %1$s",
+      "ru": "Выбранный элемент: %1$s"
+    },
+    "当应用未经有效渠道发布通知时,在屏幕上显示警告": {
+      "en": "Displays on-screen warning when an app posts a notification without a valid channel"
+    },
+    "当我们不再使用永久日志记录器进行监控时,我们需要清除保存在您设备上的日志记录器数据。": {
+      "en": "When we no longer are monitoring with the persistent logger, we are required to erase the logger data resident on your device."
+    },
+    "影院": {
+      "en": "Cinema"
+    },
+    "待机应用": {
+      "en": "Standby apps"
+    },
+    "待机空间": {
+      "en": "Standby Space"
+    },
+    "待机等待时长": {
+      "en": "Standby Waiting Time"
+    },
+    "待机设置": {
+      "en": "Standby Settings"
+    },
+    "很快": {
+      "en": "Very Fast"
+    },
+    "很慢": {
+      "en": "Very Slow"
+    },
+    "必须登录": {
+      "en": "Sign in required"
+    },
+    "快": {
+      "en": "Fast"
+    },
+    "快捷开机": {
+      "en": "Quick Boot"
+    },
+    "快进": {
+      "en": "Fast forward"
+    },
+    "快退": {
+      "en": "Rewind"
+    },
+    "忽略该网络": {
+      "en": "Ignore this network",
+      "ru": "игнорировать сеть"
+    },
+    "性能": {
+      "en": "Performance"
+    },
+    "恢复": {
+      "en": "Restore",
+      "ru": "сбросить исправления"
+    },
+    "恢复激光对焦出厂设置": {
+      "en": "Restore Laser Focus to Default",
+      "ru": "Восстановление настроек лазерного фокуса"
+    },
+    "恢复激光对焦出厂设置。": {
+      "en": "Restores the laser focus to factory settings.",
+      "ru": "восстановить настройки лазерного фокуса."
+    },
+    "恢复默认": {
+      "en": "Restore Default",
+      "ru": "восстановить по умолчанию"
+    },
+    "您可保存3个常用的画面设置,投影不同墙面时一键应用": {
+      "en": "You can save 3 common picture settings for one-click application when projecting on different walls."
+    },
+    "您可保存3个常用的画面设置,投影不同墙面时可一键应用。": {
+      "en": "You can save 3 common picture settings, which can be applied with one click when projecting on different walls."
+    },
+    "您可在设置-「画面记忆」中手动进入": {
+      "en": "You can enter in Settings -> Picture memory"
+    },
+    "您可能还需要在另一台设备上输入此密钥。": {
+      "en": "You may also need to enter this key on the other device. ",
+      "ru": "вам, возможно, также необходимо ввести этот ключ на другое устройство...."
+    },
+    "您可能还需要在另一设备上输入此pin码。": {
+      "en": "You may also need to enter this PIN on the other device. ",
+      "ru": "вам, возможно, также необходимо ввести пин - код на другое устройство...."
+    },
+    "您将不会听到下一个%1$s的闹钟响铃": {
+      "en": "You won't hear your next alarm %1$s"
+    },
+    "您将不会听到下一个%1$s的闹钟响铃,除非您在该时间之前关闭这项功能": {
+      "en": "You won't hear your next alarm %1$s unless you turn this off before then"
+    },
+    "您必须连接到网络才能使用文字转语音功能输出这种语言。": {
+      "en": "This language requires a working network connection for text-to-speech output."
+    },
+    "您输入的ip地址有误": {
+      "en": "You have entered an invalid IP address.",
+      "ru": "Ошибка ввода IP - адреса!"
+    },
+    "慢": {
+      "en": "Slow"
+    },
+    "慧眼总开关": {
+      "en": "Gesture"
+    },
+    "成像设备": {
+      "en": "Imaging"
+    },
+    "我调整好了,下一步": {
+      "en": "I have adjusted it, next step"
+    },
+    "或": {
+      "en": "or"
+    },
+    "所有工作应用": {
+      "en": "All work apps"
+    },
+    "手动亮度调节": {
+      "en": "Manual Lightness"
+    },
+    "手动对焦": {
+      "en": "Manual Focus Adjustment"
+    },
+    "手动梯形校正": {
+      "en": "Manual Keystone Correction",
+      "ru": "Ручная коррекция трапецеидального искажения"
+    },
+    "手动梯校": {
+      "en": "Manual keystone",
+      "ru": "Ручная коррекция"
+    },
+    "手动画面调整": {
+      "en": "Manual Keystone"
+    },
+    "手动设置": {
+      "en": "Manual Configuration",
+      "ru": "Ручные настройки"
+    },
+    "手动调整画面": {
+      "en": "Manual Adjust Screen"
+    },
+    "手动调节画面为方形结构": {
+      "ru": "ручное регулирование изображения как квадратной структуры."
+    },
+    "手动调节画面清晰状态": {
+      "en": "Manual Focus Adjustment"
+    },
+    "手势保持时间不足": {
+      "en": "Moved too fast"
+    },
+    "手势总开关": {
+      "en": "Gesture"
+    },
+    "手势设置": {
+      "en": "Gesture settings"
+    },
+    "手把手教你如何使投影画面与幕布完全贴合": {
+      "en": "Step-by-step guide on how to perfectly align the projection screen with the screen fabric"
+    },
+    "手掌正对投影,并保持2秒,即可暂停或播放视频。(仅适用于本地视频)。": {
+      "en": "With your arm at your side, hold your palm up towards the projection and hold it for 2 seconds to pause or play the video. (For local video only)"
+    },
+    "手机": {
+      "en": "Phone"
+    },
+    "手机可能即将关机": {
+      "en": "Phone may shutdown soon"
+    },
+    "手机可能即将关机(%1$s)": {
+      "en": "Phone may shutdown soon (%1$s)"
+    },
+    "手机音频": {
+      "en": "Phone Audio",
+      "ru": "звук мобильного телефона"
+    },
+    "手臂置于身侧,将手掌正对投影,并保持2秒,即可暂停或播放视频。(仅适用于坚果在线视频及本地视频)": {
+      "en": "With your arm at your side, hold your palm up towards the projection and hold it for 2 seconds to pause or play the video. (Only works for online JMGO and local videos)"
+    },
+    "手臂置于身侧,将手掌正对投影,并保持2秒,即可暂停视频。": {
+      "en": "With your arm at your side, hold your palm up towards the projection and hold it for 2 seconds to pause the video."
+    },
+    "手臂置于身侧并张开食指和拇指,待屏幕上出现手型图标后握拳,然后上下拖动控制音量,调节到合适音量后,松开手势即可结束操作。": {
+      "en": "Place your arm at your side and open your index finger and thumb, make a fist when the hand icon appears on the screen, then drag up and down to control the volume. Adjust to the desired volume and release the gesture to end."
+    },
+    "手臂置于身侧并张开食指和拇指,待屏幕上出现手型图标后握拳,然后左右拖动控制播放进度,调节到合适进度后,松开手势即可结束操作。(仅适用于坚果在线视频及本地视频)": {
+      "en": "Place your arm at your side and open your index finger and thumb, make a fist when the hand icon appears on the screen, then drag left and right to move the playback slider position. Adjust to the desired position and release the gesture to end. (Only works for online JMGO and local videos)"
+    },
+    "手臂置于身侧并张开食指和拇指,待屏幕上出现手型图标后握拳,然后左右拖动控制播放进度,调节到合适进度后,松开手势即可结束操作。(仅适用于本地视频)。": {
+      "en": "Place your arm at your side and open your index finger and thumb, make a fist when the hand icon appears on the screen, then drag left and right to move the playback slider position. Adjust to the desired position and release the gesture to end. (For local video only)"
+    },
+    "手臂置于身侧并张开食指和拇指。": {
+      "en": "With your arm at your side, open your index finger and thumb."
+    },
+    "打开此选项时,打开保护套直接开机": {
+      "en": "When this option is enabled, you can boot the device directly by opening the protective cover."
+    },
+    "打开该功能后,靠近出光口则会触发光机暂时关闭,离开出光口光机则会自动恢复正常": {
+      "en": "After the function is turned on, the light sources will be triggered to fade out temporarily when there are obstacle close to the light outlet"
+    },
+    "打开超级亮度需关闭墙面色彩自适应功能": {
+      "en": "Turning on Super Brightness requires turning off Wall Color Adaptation"
+    },
+    "技术支持": {
+      "en": "Technical Support"
+    },
+    "投影仪不做任何处理,直接进行音频输出,即passthrough模式": {
+      "en": "Output without Decoding"
+    },
+    "投影仪使用过程中,若自动对焦效果变得不够精确,可以进行对焦校准": {
+      "en": "Automatic focus calibration can be performed."
+    },
+    "投影仪开机后,自动启用的信号源": {
+      "en": "When the projector is turned on, it will directly enter the signal source.",
+      "ru": "после открытия проективного устройства он войдет прямо в источник сигнала."
+    },
+    "投影方式": {
+      "en": "Projection Mode",
+      "ru": "проекционный режим"
+    },
+    "投影方式:": {
+      "en": "Projection Mode:",
+      "ru": "режим проекции:"
+    },
+    "投影设备开启后,后台自动启动该应用": {
+      "en": "When the projector is turned on, this application will automatically launch in the background.",
+      "ru": "после открытия проективного устройства фоновый модуль автоматически запускается."
+    },
+    "护眼": {
+      "en": "Eye Protection Mode"
+    },
+    "拓展增强": {
+      "en": "Ultra High Speed"
+    },
+    "持续时间": {
+      "en": "Duration"
+    },
+    "指示灯": {
+      "en": "Indicator Control",
+      "ru": "световое управление"
+    },
+    "指针位置": {
+      "en": "Pointer location"
+    },
+    "按": {
+      "en": "Press"
+    },
+    "按“ok键”后切换至av信号源": {
+      "en": "Press Confirm and switch to the AV signal source.",
+      "ru": "Нажмите клавишу OK, чтобы переключиться на источник AV."
+    },
+    "按“ok键”后切换至hdmi1信号源": {
+      "en": "Press Confirm to switch to the HDMI1 signal source.",
+      "ru": "Нажмите кнопку OK для переключения на источник сигналов HDMI."
+    },
+    "按“ok键”后切换至hdmi2信号源": {
+      "en": "Press Confirm to switch to the HDMI2 signal source.",
+      "ru": "Нажмите кнопку OK, чтобы переключиться на источник HDMI2."
+    },
+    "按“ok键”后切换至hdmi信号源": {
+      "en": "Press Confirm to switch to the HDMI signal source.",
+      "ru": "Нажмите кнопку OK, чтобы переключиться на источник HDMI."
+    },
+    "按“ok键”后切换至vga信号源": {
+      "en": "Press Confirm to switch to the VGA signal source.",
+      "ru": "Нажмите кнопку OK, чтобы переключиться на источник VGA."
+    },
+    "按“ok键”后切换至本机信号源": {
+      "en": "Press Confirm to switch to the local signal source.",
+      "ru": "Нажмите кнопку OK, чтобы переключиться на источник сигнала."
+    },
+    "按流量计费": {
+      "en": "Metered"
+    },
+    "按目键管理应用": {
+      "en": "Press menu to manage apps",
+      "ru": "Нажмите меню для управления приложениями"
+    },
+    "按键管理应用": {
+      "en": "Manage apps",
+      "ru": "Управление приложениями"
+    },
+    "按键音": {
+      "en": "Keypress Sound",
+      "ru": "звук клавиши"
+    },
+    "捕获单个文件中的所有蓝牙hci包(更改此设置之后切换蓝牙开关)": {
+      "en": "Capture all Bluetooth HCI packets in a file (Toggle Bluetooth after changing this setting)"
+    },
+    "接入点暂时满载": {
+      "en": "Access point temporarily full"
+    },
+    "推荐使用标准模式": {
+      "en": "Standard mode is recommended."
+    },
+    "提交查询": {
+      "en": "Submit query",
+      "ru": "Отправить запрос"
+    },
+    "提升wlan日志记录级别(在wlan选择器中显示每个ssid的rssi)": {
+      "en": "Increase Wi‑Fi logging level, show per SSID RSSI in Wi‑Fi Picker"
+    },
+    "搜索": {
+      "en": "Search",
+      "ru": "Поиск"
+    },
+    "搜索...": {
+      "en": "Search…",
+      "ru": "Введите запрос"
+    },
+    "搜索查询": {
+      "en": "Search query",
+      "ru": "Поисковый запрос"
+    },
+    "摄像头开机自启动": {
+      "en": "Camera Start on Boot"
+    },
+    "撤消usb调试授权": {
+      "en": "Revoke USB debugging authorizations"
+    },
+    "播放": {
+      "en": "Play"
+    },
+    "播放简短的语音合成示例": {
+      "en": "Play a short demonstration of speech synthesis"
+    },
+    "播放进度": {
+      "en": "Playback progress"
+    },
+    "播放进度调节": {
+      "en": "Skip forward/backward"
+    },
+    "操作成功!恭喜你完成全部引导!": {
+      "en": "Well done! Well done, you finished the demo!"
+    },
+    "操作成功!接下来试试“进度调节”的手势吧!": {
+      "en": "Well done! Next, try using a gesture to move the playback slider position!"
+    },
+    "操作成功!该手势也可以用于继续播放视频。": {
+      "en": "Well done! The gesture can also be used to continue playing the video."
+    },
+    "操作成功!该手势也可以用于解除静音。": {
+      "en": "Well done! The gesture can also be used to unmute media."
+    },
+    "支持画面校正,运动补偿将自动关闭。": {
+      "en": "Supports picture correction; motion compensation will be automatically turned off."
+    },
+    "收听示例": {
+      "en": "Listen to an example"
+    },
+    "收起": {
+      "en": "Collapse",
+      "ru": "Свернуть"
+    },
+    "数字缩放": {
+      "en": "Digital Zoom",
+      "ru": "цифровое масштабирование"
+    },
+    "数字缩放:": {
+      "en": "Digital Zoom:",
+      "ru": "цифровое Масштабирование:"
+    },
+    "数字缩放与画面平移": {
+      "en": "Scaling and Translation"
+    },
+    "文件传输": {
+      "en": "File Transfer",
+      "ru": "Передача файла"
+    },
+    "文件已加密": {
+      "en": "Already file encrypted"
+    },
+    "文件管理": {
+      "en": "File manager",
+      "ru": "Файловый менеджер"
+    },
+    "文字": {
+      "en": "Text"
+    },
+    "文字转换成语音后的播放速度": {
+      "en": "Speed at which the text is spoken"
+    },
+    "文字转语音(tts)输出": {
+      "en": "Text-to-speech output"
+    },
+    "文字转语音设置": {
+      "en": "Text-to-speech settings"
+    },
+    "断开": {
+      "en": "Disconnect",
+      "ru": "отключение"
+    },
+    "断开有线网络": {
+      "en": "Disconnected from Ethernet Network",
+      "ru": "отключение проводной сети"
+    },
+    "新密码和确认密码不一致": {
+      "en": "New password and confirmation don’t match"
+    },
+    "新通知": {
+      "en": "New notification",
+      "ru": "Новое уведомление"
+    },
+    "旁白": {
+      "en": "Commentary"
+    },
+    "旋转": {
+      "en": "Rotate"
+    },
+    "旋转180°正投": {
+      "en": "180° Front Ceiling Projection"
+    },
+    "旋转180°背投": {
+      "en": "180° Rear Ceiling Projection"
+    },
+    "无感": {
+      "en": "Insensitivity"
+    },
+    "无法与“%1$s”进行通信。": {
+      "en": "Unable to communicate with '%1$s'. ",
+      "ru": "Не удалось установить связь с% 1 $s...."
+    },
+    "无法与“%1$s”进行配对。": {
+      "en": "Unable to pair with '%1$s'. ",
+      "ru": "невозможно совместить с% 1 $s ...."
+    },
+    "无法打开%1$s的设置": {
+      "en": "Failed to open settings for %1$s"
+    },
+    "无法扫描网络": {
+      "en": "Unable to scan the network",
+      "ru": "Невозможно сканировать сеть"
+    },
+    "无法自动连接": {
+      "en": "Won't automatically connect"
+    },
+    "无法获取": {
+      "en": "Unavailable"
+    },
+    "无法连接到%1$s。": {
+      "en": "Unable to connect to %1$s. "
+    },
+    "无法连接到“%1$s”": {
+      "en": "Can't connect to '%1$s'"
+    },
+    "无线显示认证": {
+      "en": "Wireless display certification"
+    },
+    "无线网络": {
+      "en": "Wireless Network"
+    },
+    "日志记录器缓冲区大小": {
+      "en": "Logger buffer sizes"
+    },
+    "日期": {
+      "en": "Date",
+      "ru": "Дата"
+    },
+    "时区": {
+      "en": "Time Zone",
+      "ru": "Часовой пояс"
+    },
+    "星空灰": {
+      "en": "Sky Gray"
+    },
+    "是否允许usb调试?": {
+      "en": "Allow USB debugging?"
+    },
+    "是否针对您之前授权的所有计算机撤消usb调试的访问权限?": {
+      "en": "Revoke access to USB debugging from all computers you’ve previously authorized?"
+    },
+    "显示": {
+      "en": "Advanced"
+    },
+    "显示gpu视图更新": {
+      "en": "Show GPU view updates"
+    },
+    "显示下拉菜单": {
+      "en": "Show dropdown menu",
+      "ru": "Показать раскрывающееся меню"
+    },
+    "显示其他设置": {
+      "en": "Show additional settings"
+    },
+    "显示剪辑边界、边距等。": {
+      "en": "Show clip bounds, margins, etc."
+    },
+    "显示后台anr": {
+      "en": "Show background ANRs"
+    },
+    "显示密码": {
+      "en": "Show password",
+      "ru": "Показать пароль"
+    },
+    "显示布局边界": {
+      "en": "Show layout bounds"
+    },
+    "显示播放器控件": {
+      "en": "Show player controls"
+    },
+    "显示无线显示认证选项": {
+      "en": "Show options for wireless display certification"
+    },
+    "显示没有名称的蓝牙设备": {
+      "en": "Show Bluetooth devices without names"
+    },
+    "显示点按操作反馈": {
+      "en": "Show taps"
+    },
+    "显示点按操作的视觉反馈": {
+      "en": "Show visual feedback for taps"
+    },
+    "显示硬件层更新": {
+      "en": "Show hardware layers updates"
+    },
+    "显示色彩设置": {
+      "en": "Video Color Setting"
+    },
+    "显示通知渠道警告": {
+      "en": "Show notification channel warnings"
+    },
+    "显示面(surface)更新": {
+      "en": "Show surface updates"
+    },
+    "晚安": {
+      "en": "Nighttime"
+    },
+    "普通": {
+      "en": "General"
+    },
+    "智能亮度": {
+      "en": "Smart Brightness"
+    },
+    "智能亮度调节": {
+      "en": "Auto Lightness"
+    },
+    "智能回看": {
+      "en": "Smart Play"
+    },
+    "智能对屏": {
+      "en": "Smart Screen Alignment"
+    },
+    "智能手势": {
+      "en": "Smart Gesture"
+    },
+    "智能手势教学": {
+      "en": "Intelligent Gesture Guidence"
+    },
+    "智能清晰度提升": {
+      "en": "Smart Clarity Enhancement"
+    },
+    "智能清晰度提升已关闭": {
+      "en": "Smart clarity enhancement has been turned off"
+    },
+    "智能调整画面": {
+      "en": "Smart Adjust Screen"
+    },
+    "智能防射眼": {
+      "en": "Glare Protection"
+    },
+    "暂停": {
+      "en": "Pause"
+    },
+    "暂停/播放": {
+      "en": "Pause/Play"
+    },
+    "暂无相关内容": {
+      "en": "No Content"
+    },
+    "暖": {
+      "en": "Warm",
+      "ru": "тёплый"
+    },
+    "更匹配天花板特性的画面调整,现在设定,后续自动应用。": {
+      "en": "Picture adjustment that better matches the characteristics of the ceiling.\n Set now and the settings will be applied automatically later."
+    },
+    "更多选项": {
+      "en": "More options",
+      "ru": "Ещё"
+    },
+    "更换ui主题需要重启设备后生效,是否确定更换?": {
+      "en": "Changing the UI theme requires restarting the device to take effect. \nConfirm change?"
+    },
+    "更新画面设置": {
+      "en": "Update Picture Setting"
+    },
+    "替用轨": {
+      "en": "Alternate"
+    },
+    "最大": {
+      "en": "Largest"
+    },
+    "月光白": {
+      "en": "Luna White"
+    },
+    "有%1$d条以上的新通知": {
+      "en": "More than %1$d new notifications",
+      "ru": "Новых уведомлений больше %1$d"
+    },
+    "有效的输入法": {
+      "en": "Active input methods"
+    },
+    "有线网络": {
+      "en": "Ethernet Network",
+      "ru": "проволочная сеть"
+    },
+    "未启用。点按即可切换。": {
+      "en": "Inactive. Tap to toggle."
+    },
+    "未命名的蓝牙设备": {
+      "en": "Unnamed Bluetooth Device",
+      "ru": "безымянные устройства Bluetooth"
+    },
+    "未在充电": {
+      "en": "Not charging"
+    },
+    "未开启": {
+      "en": "Disabled",
+      "ru": "не открываться"
+    },
+    "未插卡": {
+      "en": "No Card",
+      "ru": "незамкнутая карта"
+    },
+    "未检测到修改": {
+      "en": "No modifications detected.",
+      "ru": "Невозможно сохранить без изменений!"
+    },
+    "未注册": {
+      "en": "Not registered"
+    },
+    "未知": {
+      "en": "Unknown"
+    },
+    "未设置任何调试应用": {
+      "en": "No debug application set"
+    },
+    "未连接": {
+      "en": "Disconnected",
+      "ru": "не подключаться"
+    },
+    "未连接wifi": {
+      "en": "Not connected to Wi-Fi.",
+      "ru": "несвязанный WIFI"
+    },
+    "未连接到文件传输服务器": {
+      "en": "Not connected to the file transfer server",
+      "ru": "не подключен к серверу передачи файлов"
+    },
+    "未选择语言": {
+      "en": "Language not selected"
+    },
+    "本地": {
+      "en": "Local",
+      "ru": "местный"
+    },
+    "本地终端": {
+      "en": "Local terminal"
+    },
+    "本地设备": {
+      "en": "Local Device",
+      "ru": "звук устройства"
+    },
+    "本机音效": {
+      "en": "Audio Mode"
+    },
+    "来自:<br><b>%1$s</b><br><br>要与此设备配对吗?": {
+      "en": "Do you want to pair with <br><b>%1$s</b><br><br>? "
+    },
+    "极速": {
+      "en": "Ultra Speed"
+    },
+    "极速低延迟模式不支持画面校正,是否确定退出?退出将回到普通低延迟模式": {
+      "en": "Ultra-speed low latency mode does not support picture correction. Are you sure you want to exit low latency mode?"
+    },
+    "柔和": {
+      "ru": "мягкий"
+    },
+    "查看全部": {
+      "en": "See all",
+      "ru": "Показать все"
+    },
+    "查看和控制当前正在运行的服务": {
+      "en": "View and control currently running services"
+    },
+    "标定已保存": {
+      "en": "Calibration Saved."
+    },
+    "标定已取消": {
+      "en": "Calibration Canceled."
+    },
+    "标签页": {
+      "en": "Tab",
+      "ru": "Вкладка"
+    },
+    "校正": {
+      "en": "Correction",
+      "ru": "коррекция"
+    },
+    "校正时自动避障": {
+      "en": "Automatically Avoid Obstacles"
+    },
+    "根据您的使用情况,估计大约还能用到%1$s": {
+      "en": "Should last until about %1$s based on your usage"
+    },
+    "根据您的使用情况,估计大约还能用到%1$s(目前电量为%2$s)": {
+      "en": "Should last until about %1$s based on your usage (%2$s)"
+    },
+    "根据您的使用情况,大约还可使用%1$s": {
+      "en": "About %1$s left based on your usage"
+    },
+    "根据您的使用情况,大约还可使用%1$s(%2$s)": {
+      "en": "About %1$s left based on your usage (%2$s)"
+    },
+    "根据设备放置方向,自动转换为正装或吊装模式": {
+      "en": "According to the equipment placement direction, it can automatically switch to the front or hoisting mode"
+    },
+    "格式无效。": {
+      "en": "Invalid format.",
+      "ru": "Недействительный формат."
+    },
+    "桌面主题": {
+      "en": "UI Theme"
+    },
+    "桌面主题:": {
+      "en": "UI Theme:"
+    },
+    "桌面备份密码": {
+      "en": "Desktop backup password"
+    },
+    "桌面完整备份当前未设置密码保护": {
+      "en": "Desktop full backups aren’t currently protected"
+    },
+    "桌面管理": {
+      "en": "Desktop Management",
+      "ru": "управление рабочими столами"
+    },
+    "梯形校正后,将会对3d影片有影响": {
+      "en": "Keystone correction will affect the display of 3D videos.",
+      "ru": "После ступенчатой коррекции будет влиять на фильм 3D"
+    },
+    "梯形校正方式": {
+      "en": "Keystone Adjustment Style"
+    },
+    "梯形校正标定": {
+      "en": "Trapezoidal Calibration"
+    },
+    "梯形校正设置": {
+      "en": "Keystone Settings"
+    },
+    "梯校算法校准": {
+      "en": "Auto Keystone Calibration"
+    },
+    "检测到sim卡拔出": {
+      "en": "The removal of a SIM card was detected.",
+      "ru": "Проверьте сим - карту на выходе!"
+    },
+    "检测到有数据网络卡插入": {
+      "en": "The insertion of a network card was detected.",
+      "ru": "Обнаружена вставка сетевой карты данных!"
+    },
+    "检测当前网络的连接状况。": {
+      "en": "Check the connection status of the current network.",
+      "ru": "Проверка состояния текущего сетевого соединения."
+    },
+    "模式一": {
+      "en": "Mode 1"
+    },
+    "模式三": {
+      "en": "Mode 3"
+    },
+    "模式二": {
+      "en": "Mode 2"
+    },
+    "模拟位置信息应用:%1$s": {
+      "en": "Mock location app: %1$s"
+    },
+    "模拟辅助显示设备": {
+      "en": "Simulate secondary displays"
+    },
+    "模拟颜色空间": {
+      "en": "Simulate color space"
+    },
+    "正在下载": {
+      "en": "Downloading"
+    },
+    "正在完成自动对焦矫正,请勿移动投影仪": {
+      "en": "Adjusting projection picture, please do not move projector"
+    },
+    "正在扫描附近热点": {
+      "en": "Scanning for nearby hotspots",
+      "ru": "Разыскиваются горячие точки"
+    },
+    "正在断开连接...": {
+      "en": "Disconnecting...",
+      "ru": "отключает соединение..."
+    },
+    "正在校正,请确认机器水平放置": {
+      "en": "Correction in progress. Ensure the machine is placed on a level surface.",
+      "ru": "Исправьте, пожалуйста, уровень установки машины"
+    },
+    "正在检查...": {
+      "en": "Checking…"
+    },
+    "正在流式传输:%1$s": {
+      "en": "Streaming: %1$s"
+    },
+    "正在移除下载内容": {
+      "en": "Removing downloads"
+    },
+    "正在等待连接到wlan网络以进行下载": {
+      "en": "Downloads waiting for WiFi"
+    },
+    "正在等待连接到网络以进行下载": {
+      "en": "Downloads waiting for network"
+    },
+    "正在转换为文件加密": {
+      "en": "Converting to file based encryption"
+    },
+    "正在运行的服务": {
+      "en": "Running services"
+    },
+    "正在连接...": {
+      "en": "Connecting...",
+      "ru": "подключается..."
+    },
+    "正在配对...": {
+      "en": "Pairing...",
+      "ru": "спариваться..."
+    },
+    "正在配对右侧助听器...": {
+      "en": "Pairing right hearing aid…"
+    },
+    "正在配对左侧助听器...": {
+      "en": "Pairing left hearing aid…"
+    },
+    "正常": {
+      "en": "Normal"
+    },
+    "正装正投": {
+      "en": "Frontal",
+      "ru": "положительный посадка"
+    },
+    "正装背投": {
+      "en": "Rear",
+      "ru": "положительный бросок"
+    },
+    "此功能开启时,云台实时无感校正默认常开,如有需要,可手动关闭云台实时无感校正": {
+      "en": "When this feature is enabled, the gimbal's real-time imperceptible correction is always on by default. If needed, you can manually turn off the gimbal's real-time imperceptible correction."
+    },
+    "此操作将会断开您与以下设备的连接:<br><b>%1$s</b>": {
+      "en": "This action will disconnect you from the following devices: <br><b>%1$s</b>"
+    },
+    "此用户无权修改vpn设置": {
+      "en": "VPN settings are not available for this user"
+    },
+    "此用户无权修改接入点名称设置": {
+      "en": "Access Point Name settings are not available for this user"
+    },
+    "此用户无权修改网络共享设置": {
+      "en": "Tethering settings are not available for this user"
+    },
+    "此用户无法使用开发者选项": {
+      "en": "Developer options are not available for this user"
+    },
+    "此语音合成引擎能够收集语音中出现的所有信息,包括密码和信用卡号码之类的个人数据。此功能由%s引擎提供。是否启用此语音合成引擎?": {
+      "en": "This speech synthesis engine may be able to collect all the text that will be spoken, including personal data like passwords and credit card numbers. It comes from the %s engine. Enable the use of this speech synthesis engine?"
+    },
+    "此输入法可能会收集您输入的所有内容,包括密码和信用卡号等个人数据。它来自“%1$s”应用。要使用此输入法吗?": {
+      "en": "This input method may be able to collect all the text you type, including personal data like passwords and credit card numbers. It comes from the app %1$s. Use this input method?"
+    },
+    "此选项已失效,请重试。": {
+      "en": "This choice is no longer valid. Try again."
+    },
+    "每次都询问": {
+      "en": "Ask every time"
+    },
+    "氛围空间": {
+      "en": "Atmosphere Space"
+    },
+    "水平仪校正": {
+      "en": "Level Correction",
+      "ru": "Коррекция уровня"
+    },
+    "永不": {
+      "en": "Never"
+    },
+    "没有默认操作": {
+      "en": "No defaults set"
+    },
+    "沿垂直方向上下拖动,即可调节音量。": {
+      "en": "Drag up and down to adjust the volume."
+    },
+    "沿水平方向左右拖动,即可调节进度。": {
+      "en": "Drag left and right horizontally to skip backward and forward."
+    },
+    "注意:对焦校准仅在自动对焦不清晰时使用,校准过程请按语音提示操作,或在客服引导下进行。": {
+      "en": "Note: Focus calibration should only be used when the display is unclear with autofocus. Follow the voice prompts or instructions from customer service during the calibration process."
+    },
+    "注意:重新启动后,您必须将手机解锁才能运行此应用": {
+      "en": "Note: After a reboot, this app can't start until you unlock your phone"
+    },
+    "流行": {
+      "en": "Popular",
+      "ru": "популярный"
+    },
+    "测试视频": {
+      "en": "Test Video"
+    },
+    "消息权限": {
+      "en": "Message Permissions",
+      "ru": "права на сообщение"
+    },
+    "添加新网络": {
+      "en": "Add new network",
+      "ru": "Добавить новую сеть"
+    },
+    "添加模式": {
+      "en": "Add Mode"
+    },
+    "清理": {
+      "en": "Clear",
+      "ru": "чистка"
+    },
+    "清理完成": {
+      "en": "Clear Complete.",
+      "ru": "Очистка завершена"
+    },
+    "清理应用缓存": {
+      "en": "System App Cache",
+      "ru": "Очистить кэш приложений"
+    },
+    "清理所有设置参数,及您的个人资料": {
+      "en": "This will clear all your configured parameters and personal data.",
+      "ru": "Очистить все настройки и личные данные."
+    },
+    "清理无用安装包": {
+      "en": "Clear Installation Packages",
+      "ru": "Очистить бесполезный монтажный пакет"
+    },
+    "清理系统内存": {
+      "en": "Clear System Memory",
+      "ru": "Очистить системную память"
+    },
+    "清除并转换...": {
+      "en": "Wipe and convert…"
+    },
+    "清除文字": {
+      "en": "Clear text",
+      "ru": "Очистить текстовое поле"
+    },
+    "清除查询": {
+      "en": "Clear query",
+      "ru": "Удалить запрос"
+    },
+    "温馨提示:设置完成,切勿立即关机": {
+      "en": "Tip: When the configuration is complete, do not immediately switch the device off.",
+      "ru": "Примечание: Пожалуйста, не выключайте проектор сразу"
+    },
+    "游戏": {
+      "en": "Game",
+      "ru": "игра"
+    },
+    "游戏中心": {
+      "en": "Game center",
+      "ru": "Игровой центр"
+    },
+    "游戏模式": {
+      "en": "Game mode",
+      "ru": "Игровой режим"
+    },
+    "灵敏度": {
+      "en": "Sensitivity",
+      "ru": "чувствительность"
+    },
+    "炫彩": {
+      "en": "Bright-Colored",
+      "ru": "яркий"
+    },
+    "点击确定进入3d模式,切换过程会黑屏数秒,请您耐心等待。": {
+      "en": "Press Confirm to enter 3D mode. The screen will turn black for several seconds."
+    },
+    "点击遥控器\\\"确认键\\\"将重启wlan:重启时间约持续25秒左右,重启过程中将断开所有wi-fi,重启后已保存的wlan信号无需重新输入密码即可重新连接。": {
+      "en": "Press the Confirm button on your remote control to reset the WLAN. \n The device will disconnect from all Wi-Fi networks during restart. \n After reset, the device can reconnect to saved WLAN signals without the need to re-enter the password."
+    },
+    "点按即可切换到选择某天": {
+      "en": "Tap to switch to selecting a day",
+      "ru": "Нажмите, чтобы перейти к выбору дня"
+    },
+    "点按即可切换到选择某年": {
+      "en": "Tap to switch to selecting a year",
+      "ru": "Нажмите, чтобы перейти к выбору года"
+    },
+    "点按即可更改或移除用于保护桌面完整备份的密码": {
+      "en": "Tap to change or remove the password for desktop full backups"
+    },
+    "热点名称": {
+      "en": "Hotspot Name",
+      "ru": "название горячих точек"
+    },
+    "热点名称不能为空": {
+      "en": "The Hotspot name cannot be blank."
+    },
+    "热点密码": {
+      "en": "Hotspot Password",
+      "ru": "код горячей точки"
+    },
+    "热点开关": {
+      "en": "Hotspot Switch"
+    },
+    "环保": {
+      "en": "Eco-Friendly",
+      "ru": "охрана окружающей среды"
+    },
+    "环绕声": {
+      "en": "Surround sound"
+    },
+    "环绕音": {
+      "en": "Surround Sound"
+    },
+    "用于共享联系人": {
+      "en": "For Contact Sharing",
+      "ru": "для обмена контактами"
+    },
+    "用于助听器": {
+      "en": "Use for Hearing Aid"
+    },
+    "用于地图": {
+      "en": "For maps",
+      "ru": "для карт"
+    },
+    "用于媒体音频": {
+      "en": "For media audio",
+      "ru": "для медиа аудио"
+    },
+    "用于存取sim卡": {
+      "en": "For accessing SIM cards",
+      "ru": "доступ к SIM - картам"
+    },
+    "用于手机音频": {
+      "en": "For phone audio",
+      "ru": "звук для мобильного телефона"
+    },
+    "用于文件传输": {
+      "en": "For file transfer",
+      "ru": "для передачи файлов"
+    },
+    "用于输入": {
+      "en": "For input",
+      "ru": "« для ввода »"
+    },
+    "用于连接互联网": {
+      "en": "For connection to the Internet",
+      "ru": "для подключения к Интернету"
+    },
+    "用户": {
+      "en": "User",
+      "ru": "пользователь"
+    },
+    "用户1": {
+      "en": "User 1",
+      "ru": "Пользователь 1"
+    },
+    "用户2": {
+      "en": "User 2",
+      "ru": "Пользователь 2"
+    },
+    "用户:%1$s": {
+      "en": "User: %1$s"
+    },
+    "用户协议": {
+      "en": "User Agreement"
+    },
+    "用户离开后即销毁每个活动": {
+      "en": "Destroy every activity as soon as the user leaves it"
+    },
+    "由“%1$s”保存": {
+      "en": "Saved by %1$s"
+    },
+    "由管理员控制": {
+      "en": "Controlled by admin"
+    },
+    "电影": {
+      "en": "cinema"
+    },
+    "电池电量:%1$s": {
+      "en": "%1$s battery"
+    },
+    "电池设置": {
+      "en": "Battery Settings"
+    },
+    "电脑": {
+      "en": "Computer",
+      "ru": "компьютер"
+    },
+    "电脑模式": {
+      "en": "Computer Mode"
+    },
+    "电量充足": {
+      "en": "Full"
+    },
+    "电量剩余使用时间不到%1$s(%2$s)": {
+      "en": "Less than %1$s remaining (%2$s)"
+    },
+    "电量剩余使用时间超过%1$s": {
+      "en": "More than %1$s remaining"
+    },
+    "电量剩余使用时间超过%1$s(%2$s)": {
+      "en": "More than %1$s remaining (%2$s)"
+    },
+    "画幕对齐引导": {
+      "en": "Screen Alignment Guide"
+    },
+    "画面": {
+      "en": "Projection"
+    },
+    "画面动态降噪": {
+      "en": "Picture Dynamic Noise Reduction"
+    },
+    "画面复原": {
+      "en": "Projection Picture Reset"
+    },
+    "画面将实时保持清晰状态": {
+      "en": "When enabled, the display will retain clarity in real time.",
+      "ru": "после открытия экрана, изображение будет оставаться чистым в реальном времени."
+    },
+    "画面恢复初始状态,下一步": {
+      "en": "Screen restored to initial state, next step"
+    },
+    "画面智能平整": {
+      "en": "Intelligent Image Flatting"
+    },
+    "画面智能补偿": {
+      "en": "MEMC"
+    },
+    "画面校正": {
+      "en": "Projection Settings",
+      "ru": "Настройка проецирования"
+    },
+    "画面自适应": {
+      "en": "Intelligent Obstacle Avoidance"
+    },
+    "画面记忆": {
+      "en": "Picture Memory"
+    },
+    "画面调整": {
+      "en": "Picture Adjustment"
+    },
+    "画面边缘平整": {
+      "en": "Picture Edge Smoothing"
+    },
+    "画面高度调节": {
+      "en": "Picture Height Adjustment"
+    },
+    "白平衡调节": {
+      "en": "White Balance Adjustment"
+    },
+    "监控": {
+      "en": "Monitoring"
+    },
+    "目前电量为%2$s,估计大约还能用到%1$s": {
+      "en": "Should last until about %1$s (%2$s)"
+    },
+    "省电模式": {
+      "en": "Energy Saving Mode"
+    },
+    "硬件加速渲染": {
+      "en": "Hardware accelerated rendering"
+    },
+    "硬件版本": {
+      "en": "Hardware Version"
+    },
+    "确定": {
+      "en": "OK",
+      "ru": "определение"
+    },
+    "确定并重启": {
+      "en": "Confirm and Restart"
+    },
+    "确定要还原出厂设置?": {
+      "en": "Are you sure you want to restore the factory settings?"
+    },
+    "确认": {
+      "en": "Confirm"
+    },
+    "磁悬浮升降开关": {
+      "en": "Suspension Switch"
+    },
+    "磁盘信息": {
+      "en": "Drive Information",
+      "ru": "Информация на диске"
+    },
+    "示例:%1$s": {
+      "en": "Example: %1$s",
+      "ru": "Пример: %1$s"
+    },
+    "私人dns": {
+      "en": "Private DNS"
+    },
+    "私人dns提供商主机名": {
+      "en": "Private DNS provider hostname"
+    },
+    "秒": {
+      "en": "Seconds",
+      "ru": "секунда"
+    },
+    "移动网络": {
+      "en": "Mobile Network",
+      "ru": "подвижная сеть"
+    },
+    "移动触发": {
+      "en": "Triggled by Displacement"
+    },
+    "移除%1$s": {
+      "en": "Remove %1$s",
+      "ru": "Удалить \\\"%1$s\\"
+    },
+    "空格键": {
+      "en": "space",
+      "ru": "Пробел"
+    },
+    "空间版本": {
+      "en": "ARWEN Version"
+    },
+    "空间画面记忆": {
+      "en": "Image position memory",
+      "ru": "Память положения изображения"
+    },
+    "窗口中的面(surface)更新时全部闪烁": {
+      "en": "Flash entire window surfaces when they update"
+    },
+    "窗口动画缩放": {
+      "en": "Window animation scale"
+    },
+    "立体声": {
+      "en": "Stereo"
+    },
+    "立即应用": {
+      "en": "Apply now"
+    },
+    "等待调试程序": {
+      "en": "Wait for debugger"
+    },
+    "简体中文": {
+      "en": "Simplified Chinese",
+      "ru": "упрощенный китайский язык"
+    },
+    "系统": {
+      "en": "System Settings",
+      "ru": "Система"
+    },
+    "系统升级": {
+      "en": "Update Version",
+      "ru": "Обновление системы"
+    },
+    "系统将显示没有名称(只有mac地址)的蓝牙设备": {
+      "en": "Bluetooth devices without names (MAC addresses only) will be displayed"
+    },
+    "系统版本": {
+      "en": "System Version",
+      "ru": "версия системы"
+    },
+    "系统设置": {
+      "en": "System"
+    },
+    "红": {
+      "en": "Red",
+      "ru": "красный"
+    },
+    "红外信号接收": {
+      "en": "Infrared Switch"
+    },
+    "红色偏移": {
+      "en": "Negative Red"
+    },
+    "红色弱视(红绿不分)": {
+      "en": "Protanomaly (red-green)"
+    },
+    "经由其他设备连接到互联网": {
+      "en": "Connect to the Internet via other devices.",
+      "ru": "подключение к Интернету через другое оборудование"
+    },
+    "结合您的使用习惯和内容偏好,在合适的时候进行推荐": {
+      "en": "Once enabled, AI will provide you with more accurate personalized usage suggestions."
+    },
+    "结束引导": {
+      "en": "End demo"
+    },
+    "结束日期": {
+      "en": "End date",
+      "ru": "Дата окончания"
+    },
+    "绘图": {
+      "en": "Drawing"
+    },
+    "绿": {
+      "en": "Green",
+      "ru": "зелёный"
+    },
+    "绿色偏移": {
+      "en": "Negative Green"
+    },
+    "绿色弱视(红绿不分)": {
+      "en": "Deuteranomaly (red-green)"
+    },
+    "缩放和平移": {
+      "en": "Zoom and Pan"
+    },
+    "缩放比例": {
+      "en": "Zoom Scale"
+    },
+    "网络": {
+      "ru": "сеть"
+    },
+    "网络共享": {
+      "en": "Tethering"
+    },
+    "网络共享与便携式热点": {
+      "en": "Tethering & portable hotspot"
+    },
+    "网络共享硬件加速": {
+      "en": "Tethering hardware acceleration"
+    },
+    "网络出小差了": {
+      "en": "Network problem"
+    },
+    "网络列表": {
+      "en": "WLAN List"
+    },
+    "网络测速": {
+      "en": "Network Speed Test",
+      "ru": "сетевое измерение скорости"
+    },
+    "网络设置": {
+      "en": "Network settings"
+    },
+    "网络诊断": {
+      "en": "Network Diagnosis",
+      "ru": "сетевая диагностика"
+    },
+    "网络质量较差,因此未连接": {
+      "en": "Not connected due to low quality network"
+    },
+    "老电影": {
+      "en": "Vintage"
+    },
+    "耳机": {
+      "en": "Headphone"
+    },
+    "耳麦": {
+      "en": "Headset"
+    },
+    "联系我们": {
+      "en": "Contact Us"
+    },
+    "自动": {
+      "ru": "автоматически"
+    },
+    "自动(中速)": {
+      "en": "Automatic (Medium Speed)"
+    },
+    "自动(低速)": {
+      "en": "Automatic (Low Speed)"
+    },
+    "自动(高速)": {
+      "en": "Automatic (High Speed)"
+    },
+    "自动休眠": {
+      "en": "Auto Sleep"
+    },
+    "自动垂直翻转": {
+      "en": "Projection Auto Dircetion"
+    },
+    "自动对屏": {
+      "en": "Automatic Screen Alignment"
+    },
+    "自动对焦": {
+      "en": "Autofocus",
+      "ru": "Автофокус"
+    },
+    "自动对焦不清晰时,可手动标定对焦清晰度": {
+      "en": "If autofocus is unclear, focus calibration can be performed manually."
+    },
+    "自动对焦校准": {
+      "en": "Calibration completed!"
+    },
+    "自动对齐屏幕": {
+      "en": "Auto Screen Alignment"
+    },
+    "自动梯形校正": {
+      "en": "Auto Keystone Correction",
+      "ru": "Автокоррекция трапецеидального искажения"
+    },
+    "自动梯形校正功能打开时,投影仪会识别并主动避开障碍物": {
+      "en": "When automatic keystone correction is on，projection screen will avoid obstacles automatically"
+    },
+    "自动梯形校正未校准,此功能无需调节": {
+      "en": "When automatic keystone correction is off, this function is invalid"
+    },
+    "自动梯形校正校准": {
+      "en": "Auto Keystone Correction Calibration"
+    },
+    "自动梯校": {
+      "en": "Auto keystone",
+      "ru": "Автокоррекция"
+    },
+    "自动选择音频解码输出模式": {
+      "en": "output after coordinating with output device"
+    },
+    "自定义": {
+      "ru": "другой"
+    },
+    "自定义(%d)": {
+      "en": "Custom (%d)"
+    },
+    "自定义定时关机": {
+      "en": "User-Defined Timed Shutdown",
+      "ru": "другой таймер"
+    },
+    "自定义设备名称": {
+      "en": "Custom Device Name",
+      "ru": "Изменить имя устройства"
+    },
+    "自然": {
+      "en": "Natural",
+      "ru": "природа"
+    },
+    "良好": {
+      "en": "OK"
+    },
+    "色域范围": {
+      "en": "Color Range"
+    },
+    "色彩校正": {
+      "en": "Color correction"
+    },
+    "色彩调节": {
+      "en": "Color Adjust"
+    },
+    "色温": {
+      "en": "Color Temperature",
+      "ru": "цветовая температура"
+    },
+    "色温:": {
+      "en": "Color Temperature:",
+      "ru": "цветовая температура:"
+    },
+    "色相": {
+      "en": "Hue",
+      "ru": "цвет"
+    },
+    "若画面不够清晰,请按自动对焦,立即对焦": {
+      "en": "If the image is not clear enough, press Auto Focus for immediate focusing"
+    },
+    "若调节高度时需要保持最大画面<br>请在设置<fontcolor=#ffffff>【常用】</font>使用<fontcolor=#ffffff>【画面高度调节】</font>]功能": {
+      "en": "To maintain maximum picture size while adjusting height<br>please use the <font color=#ffffff>Picture Height Adjustment</font> feature in Settings<font color=#ffffff>【Common】</font>"
+    },
+    "范围无效。": {
+      "en": "Invalid range.",
+      "ru": "Недопустимый диапазон."
+    },
+    "菜单": {
+      "en": "Menu"
+    },
+    "蓝": {
+      "en": "Blue",
+      "ru": "синий"
+    },
+    "蓝光3d": {
+      "en": "Blu-ray 3D"
+    },
+    "蓝牙": {
+      "en": "Bluetooth",
+      "ru": "Bluetooth"
+    },
+    "蓝牙avrcp版本": {
+      "en": "Bluetooth AVRCP Version"
+    },
+    "蓝牙mac地址": {
+      "en": "Bluetooth MAC Address",
+      "ru": "адрес Bluetooth MAC"
+    },
+    "蓝牙与配件": {
+      "en": "Bluetooth & accessories",
+      "ru": "Bluetooth и аксессуары"
+    },
+    "蓝牙开放检测时,其他设备会看到该名称": {
+      "en": "When Bluetooth discovery is enabled, other devices will see the name of your device.",
+      "ru": "При совместном использовании горячих точек другие устройства увидят это имя"
+    },
+    "蓝牙网络共享": {
+      "en": "Bluetooth tethering"
+    },
+    "蓝牙语音遥控器配对方式:1.同时按住“菜单键”和“返回键”,待遥控器绿灯闪烁状态。2.在蓝牙界面点击刷新,找到%1$s设备,点击进行连接。": {
+      "en": "Bluetooth Voice Remote Control Pairing Method: \n1. Press and hold the Menu and Return keys at the same time until the green indicator on the remote control begins to flash. \n2. Click Refresh on the Bluetooth interface, find the %1$s device, then click Connect."
+    },
+    "蓝牙语音遥控器配对方式:同时按住“多功能键”和“菜单键”,待遥控器指示灯闪烁状态,即可完成自动连接。": {
+      "en": " Remote Controler Pairing ：\nPress and hold the Multi-function button and Menu button at the same time, wait for the indicator lightto flash to complete the automatic connection."
+    },
+    "蓝牙语音遥控器配对方式:同时按住“快捷中心键”和“设置键”,待遥控器指示灯闪烁状态,即可完成自动连接。": {
+      "en": "Bluetooth Voice Remote Control Pairing Method: \n1. Press and hold the Center Shortcut and Settings keys at the same time until the indicator on the remote control begins to flash. \n2. Click Refresh on the Bluetooth interface, find the %1$s device, then click Connect."
+    },
+    "蓝牙连接": {
+      "en": "Bluetooth",
+      "ru": "соединение Bluetooth"
+    },
+    "蓝牙配对请求": {
+      "en": "Bluetooth Pairing Request"
+    },
+    "蓝牙音频ldac编解码器:播放质量": {
+      "en": "Bluetooth Audio LDAC Codec: Playback Quality"
+    },
+    "蓝牙音频声道模式": {
+      "en": "Bluetooth Audio Channel Mode"
+    },
+    "蓝牙音频每样本位数": {
+      "en": "Bluetooth Audio Bits Per Sample"
+    },
+    "蓝牙音频编解码器": {
+      "en": "Bluetooth Audio Codec"
+    },
+    "蓝牙音频设备": {
+      "en": "BlUETOOTH"
+    },
+    "蓝牙音频采样率": {
+      "en": "Bluetooth Audio Sample Rate"
+    },
+    "蓝色偏移": {
+      "en": "Negative Blue"
+    },
+    "蓝色弱视(蓝黄不分)": {
+      "en": "Tritanomaly (blue-yellow)"
+    },
+    "补充轨": {
+      "en": "Supplementary"
+    },
+    "表示周几的列:%1$s": {
+      "en": "Column of days: %1$s",
+      "ru": "Столбец со днями недели: %1$s"
+    },
+    "西一区(gmt-00:00)": {
+      "en": "GMT -00:00"
+    },
+    "西七区(gmt-06:00)": {
+      "en": "GMT -06:00"
+    },
+    "西三区(gmt-02:00)": {
+      "en": "GMT -02:00"
+    },
+    "西九区(gmt-08:00)": {
+      "en": "GMT -08:00"
+    },
+    "西二区(gmt-01:00)": {
+      "en": "GMT -01:00"
+    },
+    "西五区(gmt-04:00)": {
+      "en": "GMT -04:00"
+    },
+    "西八区(gmt-07:00)": {
+      "en": "GMT -07:00"
+    },
+    "西六区(gmt-05:00)": {
+      "en": "GMT -05:00"
+    },
+    "西十一区(gmt-10:00)": {
+      "en": "GMT -10:00"
+    },
+    "西十二区(gmt-11:00)": {
+      "en": "GMT -11:00"
+    },
+    "西十区(gmt-9:00)": {
+      "en": "GMT -09:00"
+    },
+    "西四区(gmt-03:00)": {
+      "en": "GMT -03:00"
+    },
+    "要与<br><b>%1$s</b><br><br>设备配对,请在该设备上键入:<br><b>%2$s</b>,然后按回车键。": {
+      "en": "To pair with <br><b>%1$s</b><br><br>, input <br><b>%2$s</b> on the device, then press Enter. "
+    },
+    "要与以下设备配对:<br><b>%1$s</b><br><br>请确保其显示的配对密钥为:<br><b>%2$s</b>": {
+      "en": "To pair with the following devices: <br><b>%1$s</b><br><br>, ensure that the pairing key is displayed as: <br><b>%2$s</b>."
+    },
+    "要允许oem解锁吗?": {
+      "en": "Allow OEM unlocking?"
+    },
+    "要断开连接吗?": {
+      "en": "Do you want to disconnect? ",
+      "ru": "отключить соединение?..."
+    },
+    "要清除永久存储的日志记录器数据吗?": {
+      "en": "Clear logger persistent storage?"
+    },
+    "观影「徕卡标准」": {
+      "en": "Movie-Leica Standard"
+    },
+    "观影「徕卡炫彩」": {
+      "en": "Movie-Leica Vivid"
+    },
+    "观影「徕卡鲜艳」": {
+      "en": "Movie-Leica Vivid"
+    },
+    "视频": {
+      "en": "Video"
+    },
+    "解码方式": {
+      "en": "Audio Output Mode"
+    },
+    "触发蓝牙音频ldac编解码器选择:播放质量": {
+      "en": "Trigger Bluetooth Audio LDAC\nCodec Selection: Playback Quality"
+    },
+    "触发蓝牙音频编解码器选择": {
+      "en": "Trigger Bluetooth Audio Codec\nSelection"
+    },
+    "触发蓝牙音频编解码器选择:声道模式": {
+      "en": "Trigger Bluetooth Audio Codec\nSelection: Channel Mode"
+    },
+    "触发蓝牙音频编解码器选择:每样本位数": {
+      "en": "Trigger Bluetooth Audio Codec\nSelection: Bits Per Sample"
+    },
+    "触发蓝牙音频编解码器选择:采样率": {
+      "en": "Trigger Bluetooth Audio Codec\nSelection: Sample Rate"
+    },
+    "警告:如果开启此设置,此设备上的设备保护功能将无法使用。": {
+      "en": "WARNING: Device protection features will not work on this device while this setting is turned on."
+    },
+    "计算机": {
+      "en": "Computer"
+    },
+    "认证失败": {
+      "en": "Authentication error"
+    },
+    "记录您离开前的时间并智能提示是否回看。(仅适用于本地视频)": {
+      "en": "Records the time when you leave and intelligently prompts whether you would like to resume. (For local video only)"
+    },
+    "设为天花板模式": {
+      "en": "Set to Ceiling Mode"
+    },
+    "设备": {
+      "en": "Device",
+      "ru": "оборудование"
+    },
+    "设备管理": {
+      "en": "Device Management",
+      "ru": "управление оборудованием"
+    },
+    "设置": {
+      "en": "Settings",
+      "ru": "Настройки"
+    },
+    "设置hdcp检查行为": {
+      "en": "Set HDCP checking behavior"
+    },
+    "设置webview实现": {
+      "en": "Set WebView implementation"
+    },
+    "设置主屏幕": {
+      "en": "Settings Home"
+    },
+    "设置备份密码失败": {
+      "en": "Failure setting backup password"
+    },
+    "设置应用开发选项": {
+      "en": "Set options for app development"
+    },
+    "设置文字转语音功能要使用的语言": {
+      "en": "Sets the language-specific voice for the spoken text"
+    },
+    "设置版本": {
+      "en": "Settings Version",
+      "ru": "Настройка версии"
+    },
+    "访客": {
+      "en": "Guest"
+    },
+    "试用智能手势": {
+      "en": "Have a try"
+    },
+    "详细设置": {
+      "en": "detailed settings"
+    },
+    "语言": {
+      "en": "Language",
+      "ru": "язык"
+    },
+    "语速": {
+      "en": "Speech rate"
+    },
+    "语音搜索": {
+      "en": "Voice search",
+      "ru": "Голосовой поиск"
+    },
+    "请依次调节四角圆点位置使画面方正且中央蓝色圆形不被拉长或压扁": {
+      "en": "Please adjust the positions of the four corners in turn \n to make that the picture square and the center blue circle not elongated or flattened"
+    },
+    "请勿在25s内重复点击": {
+      "en": "Do not click repeatedly within 25s"
+    },
+    "请按遥控器": {
+      "en": "Please press the"
+    },
+    "请握拳": {
+      "en": "Make a fist"
+    },
+    "请松开手势确认调节音量。": {
+      "en": "Release the gesture to confirm the volume adjustment."
+    },
+    "请检查密码,然后重试": {
+      "en": "Check password and try again"
+    },
+    "请检查网络设置后重新加载": {
+      "en": "Please check your network settings and reload"
+    },
+    "请调整投影仪位置,使画面完全覆盖幕布/屏幕四边": {
+      "en": "please move the projector to keep every edge of screen inside the projection picture"
+    },
+    "请调整投影仪位置确保投影画面稍大于屏幕": {
+      "en": "Please move the projector \n to keep every edge of screen inside the projection picture"
+    },
+    "请调整投影仪或幕布位置,确保投影画面黑色区域完全覆盖幕布": {
+      "en": "Please adjust the position of the projector or screen fabric to ensure the black area of the projection screen fully covers the screen fabric"
+    },
+    "请输入主机名称": {
+      "en": "Please enter the Device name"
+    },
+    "请输入密码": {
+      "en": "Please input your password.",
+      "ru": "Введите пароль"
+    },
+    "请输入网络名称": {
+      "en": "Please enter the network name",
+      "ru": "Введите имя сети"
+    },
+    "请输入设备名称": {
+      "en": "Please enter a device name.",
+      "ru": "Введите имя устройства"
+    },
+    "请输入账号": {
+      "en": "Please enter username"
+    },
+    "请连接有线网络,再开启个人热点": {
+      "en": "Please connect to a wired network before turning on the personal hotspot"
+    },
+    "请选择安全性": {
+      "en": "Select the security level",
+      "ru": "пожалуйста, выберите безопасность"
+    },
+    "请选择日期": {
+      "en": "Select Date",
+      "ru": "Выберите дату"
+    },
+    "请选择范围": {
+      "en": "Select Range",
+      "ru": "Выберите диапазон дат"
+    },
+    "请重试": {
+      "en": "Please try again"
+    },
+    "调整亮度将关闭省电模式": {
+      "en": "Adjusting brightness will turn off power-saving mode."
+    },
+    "调整宽高比请先关闭自动对屏": {
+      "en": "To adjust the aspect ratio, please turn off automatic screen alignment first"
+    },
+    "调整数字缩放请先关闭自动对屏": {
+      "en": "To adjust digital scaling, please turn off automatic screen alignment first"
+    },
+    "调整时,请确保画面中部蓝色区域不会超出幕布/屏幕四边": {
+      "en": "Make sure that the blue area in the middle of the screen does not extend beyond the four edges of the screen"
+    },
+    "调整画面至适当位置": {
+      "en": "Adjust the screen to the appropriate position"
+    },
+    "调焦光耦": {
+      "en": "Focus Optocoupler",
+      "ru": "фокусирующая оптическая связь"
+    },
+    "调焦校正": {
+      "en": "Focus Correction"
+    },
+    "调焦限制": {
+      "en": "Focus Restriction"
+    },
+    "调节投影设备与屏幕的相对位置": {
+      "en": "Adjust the relative position of the projector and the display.",
+      "ru": "Настройка относительного положения проекционного устройства по отношению к экрану."
+    },
+    "调试": {
+      "en": "Debugging"
+    },
+    "调试gpu过度绘制": {
+      "en": "Debug GPU overdraw"
+    },
+    "调试应用:%1$s": {
+      "en": "Debugging application: %1$s"
+    },
+    "调试应用会在执行前等待附加调试器": {
+      "en": "Debugged application waits for debugger to attach before executing"
+    },
+    "调试非矩形剪裁操作": {
+      "en": "Debug non-rectangular clip operations"
+    },
+    "超出字符数限制(共%1$d个,上限为%2$d个)": {
+      "en": "Character limit exceeded %1$d of %2$d",
+      "ru": "Превышено ограничение на количество символов (%1$d из %2$d)"
+    },
+    "超级亮度": {
+      "en": "Overlap"
+    },
+    "跳过本手势": {
+      "en": "Skip"
+    },
+    "身份验证出现问题": {
+      "en": "Authentication problem"
+    },
+    "转到%1$s年": {
+      "en": "Navigate to year %1$s",
+      "ru": "Перейти к %1$s году"
+    },
+    "转到上一层级": {
+      "en": "Navigate up",
+      "ru": "Перейти вверх"
+    },
+    "转到上个月": {
+      "en": "Change to previous month",
+      "ru": "Перейти к предыдущему месяцу"
+    },
+    "转到下个月": {
+      "en": "Change to next month",
+      "ru": "Перейти к следующему месяцу"
+    },
+    "转到首页": {
+      "en": "Navigate home",
+      "ru": "Перейти на главный экран"
+    },
+    "转换...": {
+      "en": "Convert…"
+    },
+    "转换为文件加密": {
+      "en": "Convert to file encryption"
+    },
+    "转轮": {
+      "en": "Roto"
+    },
+    "软解码模式不可以切换3d": {
+      "en": "Can't play 3D mode in Soft Decoding"
+    },
+    "较大": {
+      "en": "Larger"
+    },
+    "辅助功能": {
+      "en": "Accessibility",
+      "ru": "вспомогательная функция"
+    },
+    "辅助对屏": {
+      "en": "Manual Keystone Correction"
+    },
+    "输入": {
+      "en": "Input"
+    },
+    "输入dns提供商的主机名": {
+      "en": "Enter hostname of DNS provider"
+    },
+    "输入了%1$d个字符(上限为%2$d个)": {
+      "en": "Characters entered %1$d of %2$d",
+      "ru": "Введено символов: %1$d из %2$d"
+    },
+    "输入内容为空,请重新输入": {
+      "en": "The input content is empty, please re-enter"
+    },
+    "输入密码即可在演示模式下恢复出厂设置": {
+      "en": "Enter password to perform factory reset in demo mode"
+    },
+    "输入法": {
+      "en": "Keyboards",
+      "ru": "метод ввода"
+    },
+    "输入设备": {
+      "en": "Input Device",
+      "ru": "« устройства ввода »"
+    },
+    "输入配对码,然后按回车键": {
+      "en": "Input the pairing code and press Enter",
+      "ru": "Введите пару кодов и нажмите клавишу обратного хода"
+    },
+    "过渡动画缩放": {
+      "en": "Transition animation scale"
+    },
+    "运动": {
+      "en": "Sports",
+      "ru": "движение"
+    },
+    "近场语音": {
+      "en": "Near-Field Speech"
+    },
+    "近场语音开启": {
+      "en": "Near-Field Speech Enabled"
+    },
+    "返回上一个手势": {
+      "en": "Previous"
+    },
+    "返回上级": {
+      "en": "Back"
+    },
+    "还剩%1$s": {
+      "en": "%1$s left"
+    },
+    "还原出厂": {
+      "en": "Reset",
+      "ru": "восстановительный выпуск"
+    },
+    "还原出厂将初始化所有设置参数,及您的个人资料。": {
+      "en": "Initiating a factory reset will clear all your configured parameters and personal data.",
+      "ru": "восстановление будет инициализировать все настройки и личные данные."
+    },
+    "还原系统": {
+      "en": "Recover System"
+    },
+    "还可使用%1$s": {
+      "en": "%1$s left"
+    },
+    "还需%1$s充满电": {
+      "en": "%1$s left until fully charged"
+    },
+    "这些设置仅适用于开发工作。一旦启用,会导致您的设备以及设备上的应用崩溃或出现异常。": {
+      "en": "These settings are intended for development use only. They can cause your device and the applications on it to break or misbehave."
+    },
+    "这是实验性功能,性能可能不稳定。": {
+      "en": "This feature is experimental and may affect performance."
+    },
+    "这是语音合成示例": {
+      "en": "This is an example of speech synthesis"
+    },
+    "进入下一步": {
+      "en": "next step"
+    },
+    "进入全屏模式": {
+      "en": "Enter fullscreen"
+    },
+    "进行墙面色彩校准将关闭低蓝光护眼和3d模式": {
+      "en": "Performing wall color calibration will turn off low blue light mode and 3D mode"
+    },
+    "进行引擎设置": {
+      "en": "Launch engine settings"
+    },
+    "远场语音": {
+      "ru": "интеллектуальная речь"
+    },
+    "远场语音开启": {
+      "en": "Far-Field Speech Enabled"
+    },
+    "连接": {
+      "en": "Connect",
+      "ru": "соединение"
+    },
+    "连接usb后启用调试模式": {
+      "en": "Debug mode when USB is connected"
+    },
+    "连接wifi或网线,开启热点将您的投影设备变为wifi热点": {
+      "en": "Connect to Wi-Fi or plug in a network cable, then enable hotspot to turn your projector into a Wi-Fi hotspot."
+    },
+    "连接到wlan网络时随机选择mac地址": {
+      "en": "Randomize MAC address when connecting to Wi‑Fi networks"
+    },
+    "连接时随机选择mac网址": {
+      "en": "Connected MAC Randomization"
+    },
+    "连接有线网络": {
+      "en": "Connected to Ethernet Network",
+      "ru": "соединение проводных сетей"
+    },
+    "连接耳机时,无法连接手机": {
+      "en": "Unable to connect the phone when the headset is connected"
+    },
+    "退出全屏模式": {
+      "en": "Exit fullscreen"
+    },
+    "适中": {
+      "en": "Medium"
+    },
+    "适用于未安装屏幕或者幕布的墙面,开启后移动投影仪会完成自动梯形校正": {
+      "en": "When enabled, the display will retain a square structure in real time.",
+      "ru": "после открытия изображение будет сохранять квадратную структуру в реальном времени."
+    },
+    "选定的日期": {
+      "en": "Selected date",
+      "ru": "Выбранная дата"
+    },
+    "选择usb配置": {
+      "en": "Select USB Configuration"
+    },
+    "选择上午或下午": {
+      "en": "Select AM or PM",
+      "ru": "Выберите AM (до полудня) или PM (после полудня)"
+    },
+    "选择个人资料": {
+      "en": "Choose profile"
+    },
+    "选择分钟": {
+      "en": "Select minutes",
+      "ru": "Выберите минуты"
+    },
+    "选择小时": {
+      "en": "Select hour",
+      "ru": "Выберите час"
+    },
+    "选择应用": {
+      "ru": "Выберите приложение"
+    },
+    "选择时间": {
+      "en": "Select time",
+      "ru": "Выбор времени"
+    },
+    "选择模拟位置信息应用": {
+      "en": "Select mock location app"
+    },
+    "选择此模式将关闭运动补偿、复原画面校正效果至初始状态,且不支持任何画面校正功能,确定开启吗?": {
+      "en": "Selecting this mode will turn off motion compensation, restore picture correction effects to initial state, and will not support any picture correction functions. Are you sure you want to activate it?"
+    },
+    "选择每个日志缓冲区的日志记录器大小": {
+      "en": "Select Logger sizes per log buffer"
+    },
+    "选择私人dns模式": {
+      "en": "Select Private DNS Mode"
+    },
+    "选择蓝牙avrcp版本": {
+      "en": "Select Bluetooth AVRCP Version"
+    },
+    "选择要在设备上永久存储的日志缓冲区": {
+      "en": "Select log buffers to store persistently on device"
+    },
+    "选择调试应用": {
+      "en": "Select debug app"
+    },
+    "通常为0000或1234": {
+      "en": "The default value is usually 0000 or 1234",
+      "ru": "обычно 10000 или 1234"
+    },
+    "通电开机": {
+      "en": "Power Boot Switch"
+    },
+    "通过adb/adt检查安装的应用是否存在有害行为。": {
+      "en": "Check apps installed via ADB/ADT for harmful behavior."
+    },
+    "通过usb验证应用": {
+      "en": "Verify apps over USB"
+    },
+    "通过调整不同频段信号大小,补偿或修饰声场": {
+      "en": "Surround sound can be modified or compensated by adjusting the signal size of different frequency bands.",
+      "ru": "корректируя размер сигнала в различных диапазонах частот, компенсируя или модифицируя звуковое поле."
+    },
+    "通过隔空手势控制投影相关功能(使用隔空手势功能时,请朝向投影,建议距离投影1.5米~3.5米,并确保光线充足,手势及脸部不被遮挡。开启后摄像头会保持常开状态,所有数据只在本地ai芯片中处理。)": {
+      "en": "Use gestures to control the projection. When using gestures, please face towards the projection and keep a distance of between 1.5m and 3.5m. Ensure that there is sufficient light and that your gestures and face are not obscured. When gestures are enabled, the camera will always be on. All data will be processed solely on the AI chip inside the device."
+    },
+    "通过隔空手势控制投影相关功能(使用隔空手势功能时,请面朝投影画面坐好,建议距离投影1.5米~3.5米,并确保光线充足,手势及脸部不被遮挡。开启后摄像头会保持常开状态,所有数据只在本地ai芯片中处理。)": {
+      "en": "Use gestures to control the projection. When using gestures, please face towards the projection and keep a distance of between 1.5m and 3.5m. Ensure that there is sufficient light and that your gestures and face are not obscured. When gestures are enabled, the camera will always be on. All data will be processed solely on the AI chip inside the device."
+    },
+    "速度": {
+      "en": "Speed"
+    },
+    "遮挡投影仪光源自动开启防刺眼模式": {
+      "en": "the light sources will be triggered to fade out temporarily when there are obstacle close to the light outlet"
+    },
+    "配对之后,所配对的设备将可以在建立连接后访问您的通讯录和通话记录。": {
+      "en": "After a device is successfully paired, it will gain access to your phone book and call logs. ",
+      "ru": "После настройки пары устройство пары будет иметь доступ к вашим записям и разговорам после установки соединения...."
+    },
+    "配对码": {
+      "en": "Pairing Code",
+      "ru": "спаренный код"
+    },
+    "配网中": {
+      "en": "Pairing Network..."
+    },
+    "配网中,请稍等...": {
+      "en": "Currently pairing, please wait..."
+    },
+    "重启wlan": {
+      "en": "Restart WLAN"
+    },
+    "重复播放一项": {
+      "en": "Current mode: Repeat one. Toggle repeat mode."
+    },
+    "重新搜索设备": {
+      "en": "Scanning nearby devices...",
+      "ru": "сканирование периферийных устройств"
+    },
+    "重置": {
+      "en": "Reset"
+    },
+    "重置成功": {
+      "en": "Reset successful",
+      "ru": "сбросить успешно!"
+    },
+    "重置语音音调": {
+      "en": "Reset speech pitch"
+    },
+    "重要提示": {
+      "en": "Important Tips"
+    },
+    "重要提示:使用3d功能需要关闭高刷新率模式,确认关闭吗?": {
+      "en": "Important Tip: The 3D feature requires turning off the high refresh rate mode. Confirm to turn off?"
+    },
+    "重试": {
+      "en": "Retry"
+    },
+    "锐度": {
+      "en": "Sharpness",
+      "ru": "острота"
+    },
+    "错误": {
+      "en": "Error",
+      "ru": "Ошибка"
+    },
+    "错误报告快捷方式": {
+      "en": "Bug report shortcut"
+    },
+    "键切换": {
+      "en": "Switch"
+    },
+    "键切换控制点": {
+      "en": "Switch",
+      "ru": "переключение клавиш"
+    },
+    "键切换调节项": {
+      "en": "Key to switch adjustment items"
+    },
+    "键撤销操作": {
+      "ru": "сброс клавиш"
+    },
+    "键旋转": {
+      "en": "Rotate"
+    },
+    "键焦点调节": {
+      "en": "Focus Adjustment"
+    },
+    "键确认": {
+      "en": "Quit",
+      "ru": "подтверждение ключом"
+    },
+    "键移动画面": {
+      "en": "Move, Zoom in/ou"
+    },
+    "键缩放": {
+      "en": "to zoom in/out"
+    },
+    "键调整": {
+      "en": "Adjust"
+    },
+    "键调整,注意观察画面图案清晰度达到最佳效果": {
+      "en": "Pay attention to observe the picture pattern clarity to achieve the best effect"
+    },
+    "键调整大小": {
+      "en": "Resize"
+    },
+    "键调节控制点位置": {
+      "en": "Press to adjust",
+      "ru": "регулировка ключа"
+    },
+    "键返回": {
+      "en": "Return",
+      "ru": "клавиша Enter"
+    },
+    "键逆时针切换": {
+      "en": "Counter Clockwise Switch"
+    },
+    "镜头开关": {
+      "en": "Lens Switch",
+      "ru": "переключатель объектива"
+    },
+    "长按": {
+      "en": "Long Press"
+    },
+    "附近的设备": {
+      "en": "Nearby Devices",
+      "ru": "периферийное оборудование"
+    },
+    "降低信号传输延迟以提升游戏体验。": {
+      "en": "Only effective when using HDMI or screen casting."
+    },
+    "陪伴模式": {
+      "en": "Companion Mode"
+    },
+    "随机播放功能已关闭": {
+      "en": "Enable shuffle mode"
+    },
+    "随机播放功能已开启": {
+      "en": "Disable shuffle mode"
+    },
+    "隐私政策": {
+      "en": "Private Policy"
+    },
+    "隐藏其他设置": {
+      "en": "Hide additional settings"
+    },
+    "隐藏播放器控件": {
+      "en": "Hide player controls"
+    },
+    "隔空手势": {
+      "en": "Gesture"
+    },
+    "零位或八位以上英文数字": {
+      "en": "Password is blank or under 8 English characters.",
+      "ru": "Пароль не может быть пустым, если он не может быть меньше 8 бит!"
+    },
+    "需要输入密码": {
+      "en": "Password required"
+    },
+    "静音/解除": {
+      "en": "Mute/Unmute"
+    },
+    "音乐": {
+      "en": "Music"
+    },
+    "音量调节": {
+      "en": "Volume"
+    },
+    "音频": {
+      "en": "Audio"
+    },
+    "音频输出": {
+      "en": "Audio Output",
+      "ru": "Вывод звука"
+    },
+    "音频通过外接设备解码": {
+      "en": "Passthrough Mixing (e.g., projector key tones, music, AI voice)"
+    },
+    "音频通过投影仪解码": {
+      "en": "Output after Decoding"
+    },
+    "音高": {
+      "en": "Pitch"
+    },
+    "颜色范围": {
+      "en": "Color Range"
+    },
+    "颜色范围:": {
+      "en": "Color Range:"
+    },
+    "风扇": {
+      "en": "Fan",
+      "ru": "вентилятор"
+    },
+    "饱和度": {
+      "en": "Saturation",
+      "ru": "насыщенность"
+    },
+    "首选引擎": {
+      "en": "Preferred engine"
+    },
+    "高": {
+      "en": "High",
+      "ru": "гладкий"
+    },
+    "高亮": {
+      "en": "High Brightness",
+      "ru": "яркий"
+    },
+    "高灵敏度": {
+      "en": "High"
+    },
+    "高级": {
+      "en": "Advanced Settings",
+      "ru": "Дополнительные настройки"
+    },
+    "高级设置": {
+      "en": "Advanced Settings",
+      "ru": "Дополнительные настройки"
+    },
+    "高速": {
+      "en": "High"
+    },
+    "高音": {
+      "en": "Treble"
+    },
+    "鲜艳": {
+      "ru": "стандарт"
+    },
+    "麦克风": {
+      "en": "Microphone"
+    },
+    "麦克风服务未初始化完成,稍后再试": {
+      "en": "Failed to initialize the microphone service. Please try again later."
+    },
+    "麦克风混响": {
+      "en": "Microphone Reverb"
+    },
+    "麦克风缓存": {
+      "en": "Microphone Cache"
+    },
+    "麦克风音量": {
+      "en": "Microphone Volume"
+    },
+    "黑色色阶": {
+      "en": "Black Level"
+    },
+    "默认": {
+      "en": "Default"
+    },
+    "默认为休眠": {
+      "en": "Default Sleep"
+    },
+    "默认为关机": {
+      "en": "Default Power Off"
+    },
+    "默认启动项": {
+      "en": "Default Startup",
+      "ru": "элемент запуска по умолчанию"
+    },
+    "默认移动数据": {
+      "en": "Default Mobile Data",
+      "ru": "перемещение данных по умолчанию"
+    },
+    "默认网关": {
+      "en": "Default Gateway",
+      "ru": "Шлюз по умолчанию"
+    },
+    "默认语言状态": {
+      "en": "Default language status"
+    }
+  }
+}
