@@ -1,4 +1,4 @@
-"""Local dictionary: curated public entries override an optional private dictionary."""
+"""Full base dictionary, curated short labels and user overrides."""
 import json, re, unicodedata
 from threading import RLock
 from pathlib import Path
@@ -18,14 +18,21 @@ def load(path):
     return {normalize(k): v for k, v in entries.items() if isinstance(v, dict)}, {normalize(k): normalize(v) for k,v in aliases.items() if isinstance(v,str)}
 
 PUBLIC, ALIASES = load(ROOT / "dictionary.json")
-try:
-    LOCAL, LOCAL_ALIASES = load(ROOT / "dictionary.local.json")
-except FileNotFoundError:
-    LOCAL, LOCAL_ALIASES = {}, {}
-DB = {**LOCAL}
+
+def optional(path):
+    try:
+        return load(path)
+    except FileNotFoundError:
+        return {}, {}
+
+BASE, BASE_ALIASES = optional(ROOT / "dictionary.base.json")
+LOCAL, LOCAL_ALIASES = optional(ROOT / "dictionary.local.json")
+DB = {**BASE}
+for key, value in LOCAL.items():
+    DB[key] = {**DB.get(key, {}), **value}
 for key, value in PUBLIC.items():
     DB[key] = {**DB.get(key, {}), **value}
-ALL_ALIASES = {**LOCAL_ALIASES, **ALIASES}
+ALL_ALIASES = {**BASE_ALIASES, **LOCAL_ALIASES, **ALIASES}
 USER_PATH = ROOT / "dictionary.user.json"
 try:
     USER, _ = load(USER_PATH)
@@ -41,7 +48,7 @@ def entry_for(text):
     key = normalize(text)
     canonical = canonical_key(text)
     with USER_LOCK:
-        return {**DB.get(canonical, {}), **USER.get(canonical, {}), **USER.get(key, {})}
+        return {**DB.get(key, {}), **DB.get(canonical, {}), **USER.get(canonical, {}), **USER.get(key, {})}
 
 def details(text, lang, fallback=None):
     entry = entry_for(text)
