@@ -1,0 +1,17 @@
+# Local Python and Swift build artifacts
+.venv*/
+__pycache__/
+*.py[cod]
+vision
+translation
+.DS_Store
+
+# Device data and local dictionaries
+dictionary.local.json
+translation-cache.json
+translation-cache.tmp
+*.apk
+*.zip
+screen*.png
+ocr.tsv
+.env
